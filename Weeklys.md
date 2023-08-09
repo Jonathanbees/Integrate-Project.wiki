@@ -1,1 +1,14 @@
-Page to put the done tasks, the next task, and the future tasks by each member weekly
+# WEEKLYS
+### What did i do?
+### What are the learnings?
+### What i am going to do?
+
+### Week 2:
+
+# Jonathan Betancur Espinosa: 
+What did i do? in the week, i talked to my team about the idea to make the project, and then, we socialized it
+What i am going to do? The next step, is to organize the information about the problem in a document or something like this
+What are the learnings?  I learn about the context of a local store and how to interact with people in search of collect similar ideas
+
+
+
