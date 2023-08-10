@@ -2,10 +2,12 @@
 
 ## 1.1. Purpose
 The software project is being developed in order to improve the sellings and the scope of a neighborhood store
-- In this digital age is very important that even a small neighborhood store can be in the digital enviromental
+- In this digital age is very important that even a small neighborhood store can be promoted in the digital environment 
 ## 1.2. Scope
 
 ## 1.3. Product Overview
+
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/fb0d2afd-f83d-42b4-929d-402c95d1971a)
 
 ### 1.3.1. Product perspective
 
