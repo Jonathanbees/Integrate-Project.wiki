@@ -4,7 +4,9 @@
 The software project is being developed in order to improve the sellings and the scope of a neighborhood store
 - In this digital age is very important that even a small neighborhood store can be promoted in the digital environment 
 ## 1.2. Scope
-
+- The product is identifying as an online store, it will allow the user buy products selled at the store and then, have different product recomendations according to a data analysis of each user looking for the most adjusted products seeing the favorite, the bought, and the rated products.
+- Is expected that the seller will improve their sellings by using the software because it will allow the store to increase the reach of it in the neighborhood, and then, improve the profits of the seller.
+ 
 ## 1.3. Product Overview
 
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/fb0d2afd-f83d-42b4-929d-402c95d1971a)
