@@ -1,7 +1,8 @@
 # 1. Introduction
 
 ## 1.1. Purpose
-
+The software project is being developed in order to improve the sellings and the scope of a neighborhood store
+- In this digital age is very important that even a small neighborhood store can be in the digital enviromental
 ## 1.2. Scope
 
 ## 1.3. Product Overview
