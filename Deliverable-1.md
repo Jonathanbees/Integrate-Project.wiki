@@ -32,6 +32,9 @@ The product is primarly an independent system. It is not part of a larger system
 - Site Adaptation Requirements: Depending on the evolution of the product, it might be necesary to migrate to other more eficient, faster and/or cheaper technologies. The product is opened to possible changes.
 
 ### 1.3.2. Product functions
+The product has various functionalities that in union make the product the desired system for both seller and customers. The most important product funtions are described below:
+- Inventory management: It is an activity performed by the seller, which covers from the product registration and updating information of products, in features such as name, price, photo, description, categories and available units.
+- Account configuration: Both the seller and the customer can configurate their accounts, the first one can update store information and the second one can register if it they have not alredy done so, and then, if they wish, update their account data.
 
 ### 1.3.3. User characteristics
 
