@@ -13,6 +13,24 @@ The software project is being developed in order to improve the sellings and the
 
 ### 1.3.1. Product perspective
 
+The product is primarly an independent system. It is not part of a larger system. However it is going to interact with other softwares such as database and external APIs
+
+- System Interfaces: The product is going to use a local database or a database located in the cloud or on a server. The seller does not have an inventory manager from which the product can request information, so it is assumed that the seller will update the information about the inventory as soon as it changes
+
+- User Interfaces: The user interface is a web application that users can interact with. From there the seller will be able to update all their information and chat with customers, and these last ones will be able to perform all the other activities, from the login to the purchasing process, and even chatting with the seller to ask for information. In addition, .
+
+- Hardware Interfaces: The product is merely based on software, so there are not hardware components to interact with. 
+
+- Software Interfaces: The product interacts with some APIs for payment validations.
+
+- Communications Interfaces: In case the seller does not have the web application open when a purchase is made, an email or SMS might be sent using APIs
+
+- Memory: It is very important the product can store the information, for that reason the data will be stored in a database to ensure the persistancy of the product.
+
+- Operations: The product allows perfom several operations such as updating information of, searching for, adding to wishlist, reviewing, generating recommendations of the products, and chatting between customers and the seller
+
+- Site Adaptation Requirements: Depending on the evolution of the product, it might be necesary to migrate to other technologies more eficient, faster and/or cheaper. The product is opened to possible changes.
+
 ### 1.3.2. Product functions
 
 ### 1.3.3. User characteristics
