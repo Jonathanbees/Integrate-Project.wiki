@@ -29,7 +29,7 @@ The product is primarly an independent system. It is not part of a larger system
 
 - Operations: The product allows perfom several operations such as updating information of, searching for, adding to wishlist, reviewing, generating recommendations of the products, and chatting between customers and the seller
 
-- Site Adaptation Requirements: Depending on the evolution of the product, it might be necesary to migrate to other technologies more eficient, faster and/or cheaper. The product is opened to possible changes.
+- Site Adaptation Requirements: Depending on the evolution of the product, it might be necesary to migrate to other more eficient, faster and/or cheaper technologies. The product is opened to possible changes.
 
 ### 1.3.2. Product functions
 
