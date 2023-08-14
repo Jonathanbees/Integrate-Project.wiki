@@ -32,16 +32,16 @@ The product is primarly an independent system. It is not part of a larger system
 - Site Adaptation Requirements: Depending on the evolution of the product, it might be necesary to migrate to other more eficient, faster and/or cheaper technologies. The product is opened to possible changes.
 
 ### 1.3.2. Product functions
-The product has various capabilities that in union make the product the desired system for both the seller and the customers. The most important product funtions are described below:
+The product has various functionalities that in union make the product the desired system for both the seller and the customers. The most important product funtions are described below:
 - Inventory management: It is an activity performed by the seller, which covers from the product registration to updating information of products, in features such as name, price, photo, description, labels and available units.
 - Account configuration: Both the seller and the customer can configurate their accounts, the first one can update store information and the second one can register (if it they have not alredy done so), and if he/she wish, update their account data.
 - Store browsing: Even if a person has not yet registered, he/she can browse the catalog of store products.
 - Keyword search: A search for a product or a category product can be perfomed typing a keyword in the search bar.
 - Shopping car: The customer can add products to the car while browsing the store before proceeding to order confirmation and payment.
 - Feedback customer: This one is actually the customer posibilities of add a product to wishlist; rate and write a review about a product, and together with the purchase history help to characterize the customer.
-- Generation of recommendations: As long as the customer is logged in and there are feedback and purchase history information, the system is expected to be able to determine which product show the customer in the main views.
+- Generation of recommendations: As long as the customer is logged in and there are feedback and purchase history information, the system is expected to be able to determine which products show the customer in the main views.
 ### 1.3.3. User characteristics
-
+Considering the system is made a small seller whose main activity is retail sails
 ### 1.3.4. Limitations
 
 ## 1.4. Definitions
