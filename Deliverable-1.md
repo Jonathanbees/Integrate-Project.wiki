@@ -46,7 +46,7 @@ The customer who is not logged in, only can browse by the store and search thing
 (It is important to note the system is made for the use of one seller in specific, but it can be adapted to any seller, configuring the database, and some details such as the logo, name...)
 The system also is made for a small seller whose main activity is retail sails, this person has a low-medium educational level. On other hand the range of customers ranges from young to old, as well as from low to medium-high educational level, therefore, a big part of this type of users might not be very familiar with the use of technologie, so it is very important the application is friendly and very intuitive
 ### 1.3.4. Limitations
-
+- Inaccuracy of product labeling: The product labeling is a task that depends on merely of the seller, they might make a mistake while writting a label, finding the correct and enough categories. For this reason, the functions of generation of recommendations and searching may be overshadowed a little.
 ## 1.4. Definitions
 
 # 2. References
