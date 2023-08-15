@@ -41,7 +41,8 @@ The product has various functionalities that in union make the product the desir
 - Feedback customer: This one is actually the customer posibilities of add a product to wishlist; rate and write a review about a product, and together with the purchase history help to characterize the customer.
 - Generation of recommendations: As long as the customer is logged in and there are feedback and purchase history information, the system is expected to be able to determine which products show the customer in the main views.
 ### 1.3.3. User characteristics
-Considering the system is made a small seller whose main activity is retail sails
+The system is made for the use of one seller in specific, but it can be adapted to any seller, configuring the database, and some details such as the logo, name...
+The system is made for a small seller whose main activity is retail sails, this person has a low-medium educational level. On other hand the range of customers ranges from young to old, as well as from low to medium-high educational level, therefore, a big part of this type of users might not be very familiar with the use of technologie, so it is very important the application is friendly and very intuitive
 ### 1.3.4. Limitations
 
 ## 1.4. Definitions
@@ -49,45 +50,6 @@ Considering the system is made a small seller whose main activity is retail sail
 # 2. References
 
 # 3. Specific requirements
-
-functional requirements:
-1. The system shall allow users to access their accounts through a login process.
-2. The system shall enable user registration through a registration form.
-
-interface requirements:
-3. The system shall create an interface that effectively displays the available products in the store.
-4. The system shall implement a user classification system based on roles to customize the user experience.
-5. The system shall design functionality to categorize products into defined categories.
-6. The system shall incorporate a search feature that enables users to search for products using keywords.
-7. The system shall develop an option that allows users to add products to a personal wish list.
-8. The system shall create a system that enables users to add products to a virtual shopping cart.
-9. The system shall implement functionality that allows users to adjust quantities of products in the cart.
-10. The system shall design a feature that enables users to remove selected products from the shopping cart.
-11. The system shall develop an option that allows users to choose their preferred payment method.
-12. The system shall create a payment system that enables users to finalize the purchase of products in the cart.
-13. The system shall implement a rating system that allows users to evaluate the products they have purchased.
-
-administration requirements:
-14. The system shall be able to add store attributes.
-15. The system shall be able to create new products.
-16. The system shall be able to read the products.
-17. The system shall be able to update products.
-18. The system shall be able to delete products.
-19. The system shall be able to create new users.
-20. The system shall be able to read the users.
-21. The system shall be able to update users.
-22. The system shall be able to delete users.
-23. The system shall be able to create new categories.
-24. The system shall be able to read the categories.
-25. The system shall be able to update categories.
-26. The system shall be able to delete categories.
-27. The system shall be able to create new clients.
-28. The system shall be able to read the clients.
-29. The system shall be able to update clients.
-30. The system shall be able to delete clients.
-31. The system shall develop a contact form that caters to the specific needs of clients.
-32. The system shall implement a system that efficiently manages user permissions.
-33. The system shall incorporate a feature that displays relevant graphs for the administrator.
 
 ## 3.1. External interfaces
 
