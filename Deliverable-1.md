@@ -41,8 +41,8 @@ The product has various functionalities that in union make the product the desir
 - Feedback customer: This one is actually the customer posibilities of add a product to wishlist; rate and write a review about a product, and together with the purchase history help to characterize the customer.
 - Generation of recommendations: As long as the customer is logged in and there are feedback and purchase history information, the system is expected to be able to determine which products show the customer in the main views.
 ### 1.3.3. User characteristics
-The system is made for the use of one seller in specific, but it can be adapted to any seller, configuring the database, and some details such as the logo, name...
-The system is made for a small seller whose main activity is retail sails, this person has a low-medium educational level. On other hand the range of customers ranges from young to old, as well as from low to medium-high educational level, therefore, a big part of this type of users might not be very familiar with the use of technologie, so it is very important the application is friendly and very intuitive
+(It is important to note the system is made for the use of one seller in specific, but it can be adapted to any seller, configuring the database, and some details such as the logo, name...)
+The system also is made for a small seller whose main activity is retail sails, this person has a low-medium educational level. On other hand the range of customers ranges from young to old, as well as from low to medium-high educational level, therefore, a big part of this type of users might not be very familiar with the use of technologie, so it is very important the application is friendly and very intuitive
 ### 1.3.4. Limitations
 
 ## 1.4. Definitions
