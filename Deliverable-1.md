@@ -59,6 +59,8 @@ The system also is made for a small seller whose main activity is retail sails, 
 
 ## 3.1. External interfaces
 
+The software doesn´t have a external interface
+
 ## 3.2. Functions
 RF1: The system shall allow users to access their accounts through a login process.
 
