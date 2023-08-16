@@ -57,43 +57,42 @@ The system also is made for a small seller whose main activity is retail sails, 
 
 # 3. Specific requirements
 
-1. The system shall allow users to access their accounts through a login process.
-2. The system shall enable user registration through a registration form.
-3. The system shall create an interface that effectively displays the available products in the store.
-4. The system shall implement a user classification system based on roles to customize the user experience.
-5. The system shall design functionality to categorize products into defined categories.
-6. The system shall incorporate a search feature that enables users to search for products using keywords.
-7. The system shall develop an option that allows users to add products to a personal wish list.
-8. The system shall create a system that enables users to add products to a virtual shopping cart.
-9. The system shall implement functionality that allows users to adjust quantities of products in the cart.
-10. The system shall design a feature that enables users to remove selected products from the shopping cart.
-11. The system shall develop an option that allows users to choose their preferred payment method.
-12. The system shall create a payment system that enables users to finalize the purchase of products in the cart.
-13. The system shall implement a rating system that allows users to evaluate the products they have purchased.
-14. The system shall be able to add store attributes.
-15. The system shall be able to create new products.
-16. The system shall be able to read the products.
-17. The system shall be able to update products.
-18. The system shall be able to delete products.
-19. The system shall be able to create new users.
-20. The system shall be able to read the users.
-21. The system shall be able to update users.
-22. The system shall be able to delete users.
-23. The system shall be able to create new categories.
-24. The system shall be able to read the categories.
-25. The system shall be able to update categories.
-26. The system shall be able to delete categories.
-27. The system shall be able to create new clients.
-28. The system shall be able to read the clients.
-29. The system shall be able to update clients.
-30. The system shall be able to delete clients.
-31. The system shall develop a contact form that caters to the specific needs of clients.
-32. The system shall implement a system that efficiently manages user permissions.
-33. The system shall incorporate a feature that displays relevant graphs for the administrator.
-
 ## 3.1. External interfaces
 
 ## 3.2. Functions
+RF1: The system shall allow users to access their accounts through a login process.
+RF2: The system shall enable user registration through a registration form.
+RF3: The system shall create an interface that effectively displays the available products in the store.
+RF4: The system shall implement a user classification system based on roles to customize the user experience.
+RF5: The system shall design functionality to categorize products into defined categories.
+RF6: The system shall incorporate a search feature that enables users to search for products using keywords.
+RF7: The system shall develop an option that allows users to add products to a personal wish list.
+RF8: The system shall create a system that enables users to add products to a virtual shopping cart.
+RF9: The system shall implement functionality that allows users to adjust quantities of products in the cart.
+RF10: The system shall design a feature that enables users to remove selected products from the shopping cart.
+RF11: The system shall develop an option that allows users to choose their preferred payment method.
+RF12: The system shall create a payment system that enables users to finalize the purchase of products in the cart.
+RF13: The system shall implement a rating system that allows users to evaluate the products they have purchased.
+RF14: The system shall be able to add store attributes.
+RF15: The system shall be able to create new products.
+RF16: The system shall be able to read the products.
+RF17: The system shall be able to update products.
+RF18: The system shall be able to delete products.
+RF19: The system shall be able to create new users.
+RF20: The system shall be able to read the users.
+RF21: The system shall be able to update users.
+RF22: The system shall be able to delete users.
+RF23: The system shall be able to create new categories.
+RF24: The system shall be able to read the categories.
+RF25: The system shall be able to update categories.
+RF26: The system shall be able to delete categories.
+RF27: The system shall be able to create new clients.
+RF28: The system shall be able to read the clients.
+RF29: The system shall be able to update clients.
+RF30: The system shall be able to delete clients.
+RF31: The system shall develop a contact form that caters to the specific needs of clients.
+RF32: The system shall implement a system that efficiently manages user permissions.
+RF33: The system shall incorporate a feature that displays relevant graphs for the administrator.
 
 ## 3.3. Usability requirements
 
