@@ -6,7 +6,6 @@
 
 # Jonathan Betancur Espinosa: 
 ## Week 2:
-### **What did I do?**
 ### **What I am going to do?**
 ### Are there any obstacles in the way?
 What did i do? in the week, i talked to my team about the idea to make the project, and then, we socialized it
@@ -24,7 +23,6 @@ What i am going to do? I am going to do the class diagram to understand the arch
 
 # Juan Jose Restrep Hernandez:
 ## Week 2:
-### **What did I do?**
 ### **What I am going to do?**
 ### Are there any obstacles in the way?
 What did I do? In this week, I discuss and decide with my team the project idea.
@@ -42,7 +40,6 @@ What am I going to do? My upcoming tasks is finalize the Functional Requirements
 
 # Santiago Gomez Alzate
 ## Week 2:
-### **What did I do?**
 ### **What I am going to do?**
 ### Are there any obstacles in the way?
 ## Week 3:
