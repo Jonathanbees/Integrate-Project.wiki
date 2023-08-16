@@ -33,25 +33,25 @@ The product is primarly an independent system. It is not part of a larger system
 
 ### 1.3.2. Product functions
 The product has various functionalities that in union make the product the desired system for both the seller and the customers. The most important product funtions are described below:
-- Inventory management: It is an activity performed by the seller, which covers from the product registration to updating information of products, in features such as name, price, photo, description, labels and available units.
-- Account configuration: Both the seller and the customer can configurate their accounts, the first one can update store information and the second one can register (if it they have not alredy done so), and if he/she wish, update their account data.
-- Store browsing: Even if a person has not yet registered, he/she can browse the catalog of store products.
-- Keyword search: A search for a product or a category product can be perfomed typing a keyword in the search bar.
-- Shopping car: The customer can add products to the car while browsing the store before proceeding to order confirmation and payment.
-- Feedback customer: This one is actually the customer posibilities of add a product to wishlist; rate and write a review about a product, and together with the purchase history help to characterize the customer.
-- Generation of recommendations: As long as the customer is logged in and there are feedback and purchase history information, the system is expected to be able to determine which products show the customer in the main views.
+- ****Inventory management:**** It is an activity performed by the seller, which covers from the product registration to updating information of products, in features such as name, price, photo, description, labels and available units.
+- ****Account configuration:**** Both the seller and the customer can configurate their accounts, the first one can update store information and the second one can register (if it they have not alredy done so), and if he/she wish, update their account data.
+- ****Store browsing:**** Even if a person has not yet registered, he/she can browse the catalog of store products.
+- ****Keyword search:**** A search for a product or a category product can be perfomed typing a keyword in the search bar.
+- ****Shopping car:**** The customer can add products to the car while browsing the store before proceeding to order confirmation and payment.
+- ****Feedback customer:**** This one is actually the customer posibilities of add a product to wishlist; rate and write a review about a product, and together with the purchase history help to characterize the customer.
+- ****Generation of recommendations:**** As long as the customer is logged in and there are feedback and purchase history information, the system is expected to be able to determine which products show the customer in the main views.
 
 The customer who is not logged in, only can browse by the store and search things. While the customer who is alredy logged in can enjoy of the rest of functionalities created for them, such as adding to shopping car, buying product, giving feedback and chatting with the seller
 ### 1.3.3. User characteristics
 (It is important to note the system is made for the use of one seller in specific, but it can be adapted to any seller, configuring the database, and some details such as the logo, name...)
 The system also is made for a small seller whose main activity is retail sails, this person has a low-medium educational level. On other hand the range of customers ranges from young to old, as well as from low to medium-high educational level, therefore, a big part of this type of users might not be very familiar with the use of technologie, so it is very important the application is friendly and very intuitive
 ### 1.3.4. Limitations
-- Inaccuracy in product labeling: The product labeling is a task that depends purely on the seller, they might make a mistake while writting a label, finding the correct and sufficient categories. For this reason, the recommendation generation and search functions can be a little overshadowed.
-- No real-time product availability data: The ideal case would be the seller had the online store inventory decoupled of the physic store, but this is likely not the case, so the common case is expected be one where the seller registers in the online store the physical inventory, but a problem could arise: One purchase may occur in the physical store, while two or more may be occurring in the online store and commiting the same inventory, that makes necessary that after the seller finishes the physical sale, confirm the paid orders from the online side taking into the current availability, if rejected a refund could be necessary
+- ****Inaccuracy in product labeling:**** The product labeling is a task that depends purely on the seller, they might make a mistake while writting a label, finding the correct and sufficient categories. For this reason, the recommendation generation and search functions can be a little overshadowed.
+- ****No real-time product availability data:**** The ideal case would be the seller had the online store inventory decoupled of the physic store, but this is likely not the case, so the common case is expected be one where the seller registers in the online store the physical inventory, but a problem could arise: One purchase may occur in the physical store, while two or more may be occurring in the online store and commiting the same inventory, that makes necessary that after the seller finishes the physical sale, confirm the paid orders from the online side taking into the current availability, if rejected a refund could be necessary
 
 ## 1.4. Definitions
-Seller: is also the product owner, the type of user who is in charge of managing the online store, and who works is the physical store.
-Customer: is the person, usually resident of the neighborhood, who wants to buy from the seller by shopping in the website
+- ****Seller:**** is also the product owner, the type of user who is in charge of managing the online store, and who works is the physical store.
+- ****Customer:**** is the person, usually resident of the neighborhood, who wants to buy from the seller by shopping in the website
 # 2. References
 
 # 3. Specific requirements
