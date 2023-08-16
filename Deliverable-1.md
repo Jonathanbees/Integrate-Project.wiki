@@ -53,7 +53,10 @@ The system also is made for a small seller whose main activity is retail sails, 
 - **API**: API stands for Application Programming Interface. Is a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, or other service.
 - **Customer:** is the person, usually resident of the neighborhood, who wants to buy from the seller by shopping in the website.
 - **Seller:** is also the product owner, the type of user who is in charge of managing the online store, and who works is the physical store.
+
 # 2. References
+
+To make sure that ShopSpot is a well-received product and that people support the idea, we conducted a survey with 40 individuals from different social groups. We wanted to find out if they agreed that the website could help the community and local small businesses achieve greater visibility, customers, and consequently, sales. Based on the survey results, we reached the conclusion that ShopSpot is a worthwhile product, and people are in favor of it. Out of all the surveyed individuals, 87.5% expressed their support for the idea and indicated that they would use the website.
 
 # 3. Specific requirements
 
