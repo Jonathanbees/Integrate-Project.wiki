@@ -56,6 +56,7 @@ The system also is made for a small seller whose main activity is retail sails, 
 # 2. References
 
 # 3. Specific requirements
+
 1. The system shall allow users to access their accounts through a login process.
 2. The system shall enable user registration through a registration form.
 3. The system shall create an interface that effectively displays the available products in the store.
