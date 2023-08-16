@@ -99,7 +99,7 @@ RF09: The system shall implement functionality that allows users to adjust quant
 
 RF10: The system shall design a feature that enables users to remove selected products from the shopping cart.
 
-RF11: The system shall provide personalized product recommendations based on the user's past purchase history and preferences. These recommendations should assist users in discovering relevant products that align with their interests and needs.
+RF11: The system shall provide personalized product recommendations based on the user's past purchase history. These recommendations should assist users in discovering relevant products that align with their interests.
 
 RF12:The system shall analyze user interactions and behavior to generate suggestions for related or similar products. These suggestions will enhance the user's shopping experience by presenting options that are likely to be of interest, encouraging further exploration and potential purchases.
 
