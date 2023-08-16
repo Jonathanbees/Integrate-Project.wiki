@@ -172,7 +172,7 @@ PR02: Payment processing should have an average latency of less than 2 seconds, 
 
 PR03: The database that stores product information, user data, and order details should be optimized for quick data retrieval and updates loading the petitions in less than 2 seconds. This will be provided using the software for a long time be measured that the performance of each action didn´t decrease
 
-Transaction Processing Time: The system must kick the user from the payment process if the time it takes to do so exceeds 10 minutes.
+PR04: The system must kick the user from the payment process if the time it takes to do so exceeds 10 minutes. This will be proved using the system and waiting the response of it be measure that the system kicks the user.
 
 
 ## 3.5. Logical database requirements
