@@ -50,8 +50,9 @@ The system also is made for a small seller whose main activity is retail sails, 
 - ****No real-time product availability data:**** The ideal case would be the seller had the online store inventory decoupled of the physic store, but this is likely not the case, so the common case is expected be one where the seller registers in the online store the physical inventory, but a problem could arise: One purchase may occur in the physical store, while two or more may be occurring in the online store and commiting the same inventory, that makes necessary that after the seller finishes the physical sale, confirm the paid orders from the online side taking into the current availability, if rejected a refund could be necessary
 
 ## 1.4. Definitions
-- ****Seller:**** is also the product owner, the type of user who is in charge of managing the online store, and who works is the physical store.
-- ****Customer:**** is the person, usually resident of the neighborhood, who wants to buy from the seller by shopping in the website
+- **API**: API stands for Application Programming Interface. Is a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, or other service.
+- **Customer:** is the person, usually resident of the neighborhood, who wants to buy from the seller by shopping in the website.
+- **Seller:** is also the product owner, the type of user who is in charge of managing the online store, and who works is the physical store.
 # 2. References
 
 # 3. Specific requirements
