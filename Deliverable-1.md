@@ -149,7 +149,23 @@ RF33: The system shall incorporate a feature that displays relevant graphs for t
 
 ## 3.3. Usability requirements
 
+UR01: The system must be available for use whenever required according to the client's necessity, this will be proved using the system in a workday by the client
+
+UR02: The system should be able to run on different devices with minimal changes to the design.This will be proved using the system in a phone verifying the usability of each part of the system
+
+UR03: The design and navigation of the application should be intuitive and user-friendly. This will be proved showing the system to different types of people and listening the reviews of that people
+
+UR04: Users' personal and financial data must be protected through HTTPS encryption and comply with security standards.
+
+UR05: The system must be capable of handling a product catalog that grows according to the client's needs without affecting performance.This will be proved putting all the products of the store and be measure of the performance using each functionality
+
+UR06: The system should allow only authenticated and authorized users to access sensitive functions and data of the virtual store.This will be proved trying to use the functionalities of the application without make registration and be measure that none of the functions are allowed
+
 ## 3.4. Performance requirements
+
+PR01: Pages must load within a maximum of 3 seconds. This will be checked taking the time since the interaction with the button until the full load in the page
+
+PR02: Payment processing should have an average latency of less than 2 seconds, ensuring a smooth shopping experience.This will be proved using the functionality in some occasions and counting the time of execution by each time
 
 ## 3.5. Logical database requirements
 
