@@ -29,7 +29,7 @@ The product is primarly an independent system. It is not part of a larger system
 
 - Operations: The product allows perfom several operations such as updating information of, searching for, adding to wishlist, reviewing, generating recommendations of the products, and chatting between customers and the seller
 
-- Site Adaptation Requirements: Depending on the evolution of the product, it might be necesary to migrate to other more eficient, faster and/or cheaper technologies. The product is opened to possible changes.
+- Site Adaptation Requirements: Depending on the evolution of the product, it might be necessary to migrate to other more eficient, faster and/or cheaper technologies. The product is opened to possible changes.
 
 ### 1.3.2. Product functions
 The product has various functionalities that in union make the product the desired system for both the seller and the customers. The most important product funtions are described below:
@@ -46,7 +46,8 @@ The customer who is not logged in, only can browse by the store and search thing
 (It is important to note the system is made for the use of one seller in specific, but it can be adapted to any seller, configuring the database, and some details such as the logo, name...)
 The system also is made for a small seller whose main activity is retail sails, this person has a low-medium educational level. On other hand the range of customers ranges from young to old, as well as from low to medium-high educational level, therefore, a big part of this type of users might not be very familiar with the use of technologie, so it is very important the application is friendly and very intuitive
 ### 1.3.4. Limitations
-- Inaccuracy of product labeling: The product labeling is a task that depends on merely of the seller, they might make a mistake while writting a label, finding the correct and enough categories. For this reason, the functions of generation of recommendations and searching may be overshadowed a little.
+- Inaccuracy of product labeling: The product labeling is a task that depends purely on the seller, they might make a mistake while writting a label, finding the correct and sufficient categories. For this reason, the recommendation generation and search functions can be a little overshadowed.
+- No real-time product availability data: The ideal case would be the seller had the online store inventory decoupled of the physic store, but this is likely not the case, so the common case is expected be one where the seller registers in the online store the physical inventory, but a problem could arise: One purchase may occur in the physical store, while two or more may be occurring in the online store and commiting the same inventory, that makes necessary that after the seller finishes the physical sale, confirm the paid orders from the online side taking into the current availability, if rejected a refund could be necessary
 ## 1.4. Definitions
 
 # 2. References
