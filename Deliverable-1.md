@@ -17,7 +17,7 @@ The product is primarly an independent system. It is not part of a larger system
 
 - ****System Interfaces:**** The product is going to use a local database or a database located in the cloud or on a server. The seller does not have an inventory manager from which the product can request information, so it is assumed that the seller will update the information about the inventory as soon as it changes
 
-- User Interfaces:**** The user interface is a web application that users can interact with. From there the seller will be able to update all their information and chat with customers, and these last ones will be able to perform all the other activities, from the login to the purchasing process, and even chatting with the seller to ask for information. These ones will have to be very intuitive for an expected range of people over 18 years old.
+- ****User Interfaces:**** The user interface is a web application that users can interact with. From there the seller will be able to update all their information and chat with customers, and these last ones will be able to perform all the other activities, from the login to the purchasing process, and even chatting with the seller to ask for information. These ones will have to be very intuitive for an expected range of people over 18 years old.
 
 - ****Hardware Interfaces:**** The product is merely based on software, so there are not hardware components to interact with. 
 
