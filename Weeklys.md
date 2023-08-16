@@ -41,9 +41,12 @@ What am I going to do? My upcoming tasks is finalize the Functional Requirements
 # Santiago Gomez Alzate
 ## Week 2:
 ### **What I am going to do?**
+I will dedicate myself to understand the problem my colleagues propose to address, or see possible alternatives. In any case try to see how to implement the part of data analytics that we are asked.
 ### Are there any obstacles in the way?
+First of all, I couldn't go to class, so it was a little difficult to get up to speed on what the team wanted to do and the conditions shared during the class. For my part, it is difficult to know which type of project can be implemented and which cannot.
 ## Week 3:
 ### **What did I do?**
+As a team we were able to make the project idea clear, this being a system that would help a small neighborhood vendor maximize their reach. I was able to give ideas on how to implement data analytics in the project. I was also able to define a part of the functional requirements of the system.
 ### **What I am going to do?**
 ### Are there any obstacles in the way?
 ## Week 4:
@@ -52,7 +55,9 @@ What am I going to do? My upcoming tasks is finalize the Functional Requirements
 ### Are there any obstacles in the way?
 ## Week 5:
 ### **What did I do?**
+Hice algunos avances en el entregable 
 ### **What I am going to do?**
+Voy a colaborar 
 ### Are there any obstacles in the way?
 
 
