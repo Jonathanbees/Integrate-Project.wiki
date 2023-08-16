@@ -52,11 +52,9 @@ The system also is made for a small seller whose main activity is retail sails, 
 ## 1.4. Definitions
 - **API**: API stands for Application Programming Interface. Is a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, or other service.
 - **Customer:** is the person, usually resident of the neighborhood, who wants to buy from the seller by shopping in the website.
-- **Seller:** is also the product owner, the type of user who is in charge of managing the online store, and who works is the physical store.
+- **Seller:** is also the product owner, the type of user who is in charge of managing the online store, and who works in the physical store.
 
 # 2. References
-
-(To make sure that ShopSpot is a well-received product and that people support the idea, we conducted a survey with 40 individuals from different social groups. We wanted to find out if they agreed that the website could help the community and local small businesses achieve greater visibility, customers, and consequently, sales. Based on the survey results, we reached the conclusion that ShopSpot is a worthwhile product, and people are in favor of it. Out of all the surveyed individuals, 87.5% expressed their support for the idea and indicated that they would use the website.)
 
 Throughout historical evolution, the utilization of technology to carry out transactions linked to acquiring goods has undergone noteworthy transformations. From early records of products many centuries ago to promotional publications of past decades, and after an unceasing stream of innovations and progress, a contemporary event of significance marked a turning point in purchasing behaviors: The rise of online commerce platforms and the adoption of these tools to obtain products were greatly propelled by this transformation, thus generating an opportunity for companies to enhance the virtual shopping experience and attract buyers due to the reach achieved by this "trend." For a substantial majority, around 80% of consumers, they believe that electronic shopping platforms offer a pleasant user experience and it is highly likely they will return to the site, thereby contributing to a further expansion of these practices. Colombia is not the exception, this country has experimented an important increase in the e-commerce sector, according to a report of CCCE(Camara Colombiana de Comercio Electronico) in the first quarter of 2021 the sellings through electronic commerce increased 44%. In addition the report says that in that period the time the trend of colombian people was to acquire everyday and basic goods and services, instead of luxurious things [Ventas en linea crecieron un 44% durante el primer trimestre de 2021 en Colombia](https://www.semana.com/economia/capsulas/articulo/ventas-en-linea-crecieron-un-44-durante-el-primer-trimestre-de-2021-en-colombia/202139/) 
 
@@ -145,7 +143,7 @@ RF31: The system shall develop a contact form that caters to the specific needs 
 
 RF32: The system shall implement a system that efficiently manages user permissions.
 
-RF33: The system shall incorporate a feature that displays relevant graphs for the administrator.
+RF33: The system should incorporate a feature that displays relevant graphs for the administrator.
 
 ## 3.3. Usability requirements
 
