@@ -62,7 +62,7 @@ Throughout historical evolution, the utilization of technology to carry out tran
 
 ShopSpot addresses a set of key challenges faced by sellers aiming to expand their businesses into the digital realm, as well as buyers seeking these local products but, for various reasons, are unable to access them. These issues that the software strives to resolve are:
 
-
+The system will connect to the users' database through the HTTPS protocol, which ensures their integrity, while private access routes will be defined to guarantee security when using the system.
 
 # 3. Specific requirements
 
