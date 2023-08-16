@@ -48,6 +48,7 @@ The system also is made for a small seller whose main activity is retail sails, 
 ### 1.3.4. Limitations
 - ****Inaccuracy in product labeling:**** The product labeling is a task that depends purely on the seller, they might make a mistake while writting a label, finding the correct and sufficient categories. For this reason, the recommendation generation and search functions can be a little overshadowed.
 - ****No real-time product availability data:**** The ideal case would be the seller had the online store inventory decoupled of the physic store, but this is likely not the case, so the common case is expected be one where the seller registers in the online store the physical inventory, but a problem could arise: One purchase may occur in the physical store, while two or more may be occurring in the online store and commiting the same inventory, that makes necessary that after the seller finishes the physical sale, confirm the paid orders from the online side taking into the current availability, if rejected a refund could be necessary
+- ****Use of the software by an internet connection:**** The use of the software will only be provided by an internet connection because the software is a webpage that also connects to a database
 
 ## 1.4. Definitions
 - **API**: API stands for Application Programming Interface. Is a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, or other service.
@@ -168,6 +169,11 @@ UR06: The system should allow only authenticated and authorized users to access 
 PR01: Pages must load within a maximum of 3 seconds. This will be checked taking the time since the interaction with the button until the full load in the page
 
 PR02: Payment processing should have an average latency of less than 2 seconds, ensuring a smooth shopping experience.This will be proved using the functionality in some occasions and counting the time of execution by each time
+
+PR03: The database that stores product information, user data, and order details should be optimized for quick data retrieval and updates loading the petitions in less than 2 seconds. This will be provided using the software for a long time be measured that the performance of each action didn´t decrease
+
+Transaction Processing Time: The system must kick the user from the payment process if the time it takes to do so exceeds 10 minutes.
+
 
 ## 3.5. Logical database requirements
 
