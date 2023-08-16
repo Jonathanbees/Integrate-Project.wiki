@@ -48,6 +48,9 @@ The system also is made for a small seller whose main activity is retail sails, 
 ### 1.3.4. Limitations
 - Inaccuracy of product labeling: The product labeling is a task that depends purely on the seller, they might make a mistake while writting a label, finding the correct and sufficient categories. For this reason, the recommendation generation and search functions can be a little overshadowed.
 - No real-time product availability data: The ideal case would be the seller had the online store inventory decoupled of the physic store, but this is likely not the case, so the common case is expected be one where the seller registers in the online store the physical inventory, but a problem could arise: One purchase may occur in the physical store, while two or more may be occurring in the online store and commiting the same inventory, that makes necessary that after the seller finishes the physical sale, confirm the paid orders from the online side taking into the current availability, if rejected a refund could be necessary
+- No real-time product availability data: The ideal case would be the seller to have the online store inventory decoupled from the physical store, but this is likely not the case, so the common case is expected to be one where the seller registers in the online store the physical inventory, but a problem could arise: One purchase may occur in the physical store, while two or more may be occurring in the online store and committing the same inventory, that makes necessary that after the seller finishes the physical sale, and then confirm the paid orders from the online store taking into account the current availability, if rejected a refund could be necessary
+
+Translated with www.DeepL.com/Translator (free version)
 ## 1.4. Definitions
 
 # 2. References
