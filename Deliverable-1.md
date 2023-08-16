@@ -58,6 +58,12 @@ The system also is made for a small seller whose main activity is retail sails, 
 
 To make sure that ShopSpot is a well-received product and that people support the idea, we conducted a survey with 40 individuals from different social groups. We wanted to find out if they agreed that the website could help the community and local small businesses achieve greater visibility, customers, and consequently, sales. Based on the survey results, we reached the conclusion that ShopSpot is a worthwhile product, and people are in favor of it. Out of all the surveyed individuals, 87.5% expressed their support for the idea and indicated that they would use the website.
 
+Throughout historical evolution, the utilization of technology to carry out transactions linked to acquiring goods has undergone noteworthy transformations. From early records of products many centuries ago to promotional publications of past decades, and after an unceasing stream of innovations and progress, a contemporary event of significance marked a turning point in purchasing behaviors: The rise of online commerce platforms and the adoption of these tools to obtain products were greatly propelled by this transformation, thus generating an opportunity for companies to enhance the virtual shopping experience and attract buyers due to the reach achieved by this "trend." For a substantial majority, around 80% of consumers, they believe that electronic shopping platforms offer a pleasant user experience and it is highly likely they will return to the site, thereby contributing to a further expansion of these practices.
+
+ShopSpot addresses a set of key challenges faced by sellers aiming to expand their businesses into the digital realm, as well as buyers seeking these local products but, for various reasons, are unable to access them. These issues that the software strives to resolve are:
+
+
+
 # 3. Specific requirements
 
 ## 3.1. External interfaces
