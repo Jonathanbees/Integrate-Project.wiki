@@ -81,23 +81,23 @@ The system will connect to the users' database through the HTTPS protocol, which
 The software doesn´t have an external interface
 
 ## 3.2. Functions
-RF1: The system shall allow users to access their accounts through a login process.
+RF01: The system shall allow users to access their accounts through a login process.
 
-RF2: The system shall enable user registration through a registration form.
+RF02: The system shall enable user registration through a registration form.
 
-RF3: The system shall create an interface that effectively displays the available products in the store.
+RF03: The system shall create an interface that effectively displays the available products in the store.
 
-RF4: The system shall implement a user classification system based on roles to customize the user experience.
+RF04: The system shall implement a user classification system based on roles to customize the user experience.
 
-RF5: The system shall design functionality to categorize products into defined categories.
+RF05: The system shall design functionality to categorize products into defined categories.
 
-RF6: The system shall incorporate a search feature that enables users to search for products using keywords.
+RF06: The system shall incorporate a search feature that enables users to search for products using keywords.
 
-RF7: The system shall develop an option that allows users to add products to a personal wish list.
+RF07: The system shall develop an option that allows users to add products to a personal wish list.
 
-RF8: The system shall create a system that enables users to add products to a virtual shopping cart.
+RF08: The system shall create a system that enables users to add products to a virtual shopping cart.
 
-RF9: The system shall implement functionality that allows users to adjust quantities of products in the cart.
+RF09: The system shall implement functionality that allows users to adjust quantities of products in the cart.
 
 RF10: The system shall design a feature that enables users to remove selected products from the shopping cart.
 
