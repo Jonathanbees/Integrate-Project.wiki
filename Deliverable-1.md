@@ -179,6 +179,12 @@ PR04: The system must kick the user from the payment process if the time it take
 
 ## 3.6. Design constraints
 
+The system must be a web application developed in HTML, CSS, JS, Python and Django and using libraries according to it.
+The system must use django as the bussiness logical and make the request, petitions, and connections between UI and database.
+The system must respect the model - view - template structuring provided by the framework.
+The system must have data analysis to provide information to the web application itself.
+The system must have a responsive design.
+
 # 4. Video
 
 # 5. Project management
