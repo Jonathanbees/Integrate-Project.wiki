@@ -1,6 +1,6 @@
 # WEEKLYS
 ### **What did I do?**
-### **What I am going to do?**
+### **What am I going to do?**
 ### Are there any obstacles in the way?
 
 
@@ -8,14 +8,14 @@
 ## Week 2:
 ### **What did I do?**
 In the week, i talked to my team about the idea to make the project, and then, we socialized it
-### **What I am going to do?**
+### **What am I going to do?**
 The next step, is to organize the information about the problem in a document and the github
 ### Are there any obstacles in the way?
 The obstacle is to syncronize the schedule of all the members because we have different classes
 ## Week 3:
 ### **What did I do?**
 I did the previous searching of the Functional Requirements and the write it, and contribute to the specific funcionalities ideas to implement into the project
-### **What I am going to do?**
+### **What am I going to do?**
 I am going to do the class diagram to understand the architecture of the system and finished the writing of the Functional requirements
 ### Are there any obstacles in the way?
 The obstacle is that we are not sure of the scope of the project because there are several ideas to improve it
@@ -25,7 +25,7 @@ The obstacle is that we are not sure of the scope of the project because there a
 
 # Juan Jose Restrep Hernandez:
 ## Week 2:
-### **What I am going to do?**
+### **What am I going to do?**
 During this week, I discuss and decide with my team the project idea. And learn a few about how to use Django and HTML
 ### Are there any obstacles in the way?
 The only obstacle is that we are going to use Django to create the project and I don't know how to program in HTML
@@ -33,14 +33,14 @@ The only obstacle is that we are going to use Django to create the project and I
 ## Week 3:
 ### **What did I do?**
 I did some research on Functional Requirements and provided functionalities for the project to implementation. Also, I watched some videos about Django and HTML to understand better its use.
-### **What I am going to do?**
+### **What am I going to do?**
 I completed the requirements statement and finish de workshop about Django that the teacher assign us in class.
 ### Are there any obstacles in the way?
 Although I have some problems with the installation of some programs while doing the workshop the coding part was all perfect thanks to the videos a saw during the week 
 ## Week 4:
 ### **What did I do?**
 I tried to overtake most of the workshop part B as I could but I have some problems so I wait till the class to ask the teacher for some help, and also, work on the project with my team.
-### **What I am going to do?**
+### **What am I going to do?**
 Try to finish part B of the workshop and learn more about the use of Django.
 ### Are there any obstacles in the way?
 I still have problems with part B so I'll talk with the monitor to see if he can help me to solve the problem.
@@ -49,27 +49,27 @@ I still have problems with part B so I'll talk with the monitor to see if he can
 
 # Santiago Gomez Alzate
 ## Week 2:
-### **What I am going to do?**
+### **What am I going to do?**
 I will dedicate myself to understand the problem my colleagues propose to address, or see possible alternatives. In any case try to see how to implement the part of data analytics that we are asked.
 ### Are there any obstacles in the way?
 First of all, I couldn't go to class, so it was a little difficult to get up to speed on what the team wanted to do and the conditions shared during the class. For my part, it is difficult to know which type of project can be implemented and which cannot.
 ## Week 3:
 ### **What did I do?**
 As a team we were able to make the project idea clear, this being a system that would help a small neighborhood vendor maximize their reach. I was able to give ideas on how to implement data analytics in the project. I was also able to define a part of the functional requirements of the system.
-### **What I am going to do?**
+### **What am I going to do?**
 I'm going to learn more about Django, given how necessary it will be in our project. I'm going to help my team to define the other specific things we need for the project and for the deliverable.
 ### Are there any obstacles in the way?
 ## Week 4:
 ### **What did I do?**
 I was able to establish restrictions for the use of the system by the different actors. As for the part of product recommendation, a perhaps inefficient way to do the process, is to make a customer's liking for a product and indirectly start at 0 or neutral, and as the corresponding feedback is given, increase or decrease and I get the recommendation of this. We defined practically all the functional requirements along with some non-functional requirements of our system. We talked with the teacher to solve some doubts. 
-### **What I am going to do?**
+### **What am I going to do?**
 We started as a team to advance in a good part of deliverable number 1. Especially to pass the requirements that are almost ready. I am going to advance especially the points 1 of the deliverable, and in an auxiliary way the points 2 and 3. We are going to improve the class model to make it an efficient and concise system.
 ### Are there any obstacles in the way?
 It is still difficult to perfect the correct class model for the database, as there is discussion between what should go and what should not. Some points of the deliverable are a bit confusing
 ## Week 5:
 ### **What did I do?**
 I did with my work team the rest of the missing points of the deliverable, the video, and other diagrams, we have also discussed from small to big details of the project, many times we have reached consensus and we feel that this makes our project better and better.
-### **What I am going to do?**
+### **What am I going to do?**
 I will support the first deliverable of the work with my team, more than the fact that we are doing well, I hope to receive adequate feedback to improve what we are doing.
 ### Are there any obstacles in the way?
 It is difficult to know the proper way to make an effective product recommendation algorithm, I will ask Prof. Paola about it.
