@@ -92,7 +92,7 @@ RF05: The system should design functionality to categorize products into defined
 
 RF06: The system should incorporate a search feature that enables users to search for products using keywords.
 
-RF07: The system shall develop an option that allows users to add products to a personal wish list.
+RF07: The system could develop an option that allows users to add products to a personal wish list.
 
 RF08: The system shall create a system that enables users to add products to a virtual shopping cart.
 
@@ -100,15 +100,15 @@ RF09: The system should implement functionality that allows users to adjust quan
 
 RF10: The system should design a feature that enables users to remove selected products from the shopping cart.
 
-RF11: The system shall provide personalized product recommendations based on the user's past purchase history. These recommendations should assist users in discovering relevant products that align with their interests.
+RF11: The system could provide personalized product recommendations based on the user's past purchase history. These recommendations should assist users in discovering relevant products that align with their interests.
 
-RF12:The system shall analyze user interactions and behavior to generate suggestions for related or similar products. These suggestions will enhance the user's shopping experience by presenting options that are likely to be of interest, encouraging further exploration and potential purchases.
+RF12:The system could analyze user interactions and behavior to generate suggestions for related or similar products. These suggestions will enhance the user's shopping experience by presenting options that are likely to be of interest, encouraging further exploration and potential purchases.
 
 RF13: The system shall develop an option that allows users to choose their preferred payment method.
 
 RF14: The system shall create a payment system that enables users to finalize the purchase of products in the cart.
 
-RF15: The system shall implement a rating system that allows users to evaluate the products they have purchased.
+RF15: The system could implement a rating system that allows users to evaluate the products they have purchased.
 
 RF16: The system shall be able to add store attributes.
 
@@ -144,11 +144,11 @@ RF31: The system shall be able to update clients.
 
 RF32: The system shall be able to delete clients.
 
-RF33: The system shall develop a contact form that caters to the specific needs of clients.
+RF33: The system could create a contact form to facilitate communication between the client and the seller.
 
 RF34: The system shall implement a system that efficiently manages user permissions.
 
-RF35: The system should incorporate a feature that displays relevant graphs for the administrator.
+RF35: The system could incorporate a feature that displays relevant graphs for the administrator.
 
 ## 3.3. Usability requirements
 
