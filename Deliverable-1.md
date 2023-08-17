@@ -179,8 +179,8 @@ PR04: The system must kick the user from the payment process if the time it take
 Customer's information:(Name, username, email, password, phone number)
 Product's information:(Name,image,id,description,price,availability product, company, categories)
 Categorie's information:(Name)
+Store's information:(Rut, name, phone, email, description, address)
 Shpping car's information:(Product Ids, customer Id, subtotal, payment method)
-
 
 ### b) Frequency of use:
 
