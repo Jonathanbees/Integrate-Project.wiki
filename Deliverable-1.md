@@ -189,6 +189,13 @@ Shpping car's information:(Product Ids, customer Id, subtotal, payment method)
 
 ### b) Frequency of use:
 
+Product: Accessed frecuently by each time that the page is open
+
+Shopping car information: Use frecuently by each time the customer makes a purchase
+
+Categories information: Use frecuently each time the customer explore the webpage
+
+
 ### c) Accessing capabilities:
 
 ### d) Data entities and their relationships:
