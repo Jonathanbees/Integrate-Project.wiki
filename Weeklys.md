@@ -6,22 +6,24 @@
 
 # Jonathan Betancur Espinosa: 
 ## Week 2:
+### **What did I do?**
+In the week, i talked to my team about the idea to make the project, and then, we socialized it
 ### **What I am going to do?**
+The next step, is to organize the information about the problem in a document and the github
 ### Are there any obstacles in the way?
-What did i do? in the week, i talked to my team about the idea to make the project, and then, we socialized it
-What i am going to do? The next step, is to organize the information about the problem in a document or something like this
-What are the learnings?  I learned about the context of a local store and how to interact with people in search of collect similar ideas
+The obstacle is to syncronize the schedule of all the members because we have different classes
 ## Week 3:
 ### **What did I do?**
+I did the previous searching of the Functional Requirements and the write it, and contribute to the specific funcionalities ideas to implement into the project
 ### **What I am going to do?**
+I am going to do the class diagram to understand the architecture of the system and finished the writing of the Functional requirements
 ### Are there any obstacles in the way?
-What did i do? I did the previous searching of the Functional Requirements and the write it, and contribute to the specific funcionalities ideas to implement into the project
-What i am going to do? I am going to do the class diagram to understand the architecture of the system and finished the writing of the Functional requirements
+The obstacle is that we are not sure of the scope of the project because there are several ideas to improve it
 ## Week 4:
 ## Week 5:
 
 
-# Juan Jose Restrep Hernandez:
+# Juan Jose Restrepo Hernandez:
 ## Week 2:
 ### **What I am going to do?**
 ### Are there any obstacles in the way?
