@@ -54,6 +54,8 @@ The system also is made for a small seller whose main activity is retail sails, 
 - **API**: API stands for Application Programming Interface. Is a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, or other service.
 - **Customer:** is the person, usually resident of the neighborhood, who wants to buy from the seller by shopping in the website.
 - **Seller:** is also the product owner, the type of user who is in charge of managing the online store, and who works in the physical store.
+- **CRUD:** CRUD is an acronym that comes from the world of computer programming and refers to the four functions that are considered necessary to implement a persistent storage application: create, read, update and delete.
+- **Product:** is an article or substance that is manufactured or refined for sale.
 
 # 2. References
 
