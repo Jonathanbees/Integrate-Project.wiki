@@ -88,17 +88,17 @@ RF03: The system shall create an interface that effectively displays the availab
 
 RF04: The system shall implement a user classification system based on roles to customize the user experience.
 
-RF05: The system shall design functionality to categorize products into defined categories.
+RF05: The system should design functionality to categorize products into defined categories.
 
-RF06: The system shall incorporate a search feature that enables users to search for products using keywords.
+RF06: The system should incorporate a search feature that enables users to search for products using keywords.
 
 RF07: The system shall develop an option that allows users to add products to a personal wish list.
 
 RF08: The system shall create a system that enables users to add products to a virtual shopping cart.
 
-RF09: The system shall implement functionality that allows users to adjust quantities of products in the cart.
+RF09: The system should implement functionality that allows users to adjust quantities of products in the cart.
 
-RF10: The system shall design a feature that enables users to remove selected products from the shopping cart.
+RF10: The system should design a feature that enables users to remove selected products from the shopping cart.
 
 RF11: The system shall provide personalized product recommendations based on the user's past purchase history. These recommendations should assist users in discovering relevant products that align with their interests.
 
