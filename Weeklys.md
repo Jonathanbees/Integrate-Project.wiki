@@ -25,7 +25,7 @@ The obstacle is that we are not sure of the scope of the project because there a
 
 # Juan Jose Restrep Hernandez:
 ## Week 2:
-### **What am I going to do?**
+### **What I am going to do?**
 During this week, I discuss and decide with my team the project idea. And learn a few about how to use Django and HTML
 ### Are there any obstacles in the way?
 The only obstacle is that we are going to use Django to create the project and I don't know how to program in HTML
@@ -33,18 +33,26 @@ The only obstacle is that we are going to use Django to create the project and I
 ## Week 3:
 ### **What did I do?**
 I did some research on Functional Requirements and provided functionalities for the project to implementation. Also, I watched some videos about Django and HTML to understand better its use.
-### **What am I going to do?**
+### **What I am going to do?**
 I completed the requirements statement and finish de workshop about Django that the teacher assign us in class.
 ### Are there any obstacles in the way?
 Although I have some problems with the installation of some programs while doing the workshop the coding part was all perfect thanks to the videos a saw during the week 
+
 ## Week 4:
 ### **What did I do?**
-I tried to overtake most of the workshop part B as I could but I have some problems so I wait till the class to ask the teacher for some help, and also, work on the project with my team.
-### **What am I going to do?**
-Try to finish part B of the workshop and learn more about the use of Django.
+I tried to overtake most of the workshop part B as I could and also, work on the project with my team.
+### **What I am going to do?**
+Try to finish part B of the workshop and learn more about how to use Django.
+### Are there any obstacles in the way?
+I have some problems so I wait till the class to ask the teacher for some help
+
+## Week 5:
+### **What did I do?**
+I work a lot on the project, especially on the requirements and the rest of the items.
+### **What I am going to do?**
+Try to finish part B of the workshop and keep working on the project to have everything done for the first delivery.
 ### Are there any obstacles in the way?
 I still have problems with part B so I'll talk with the monitor to see if he can help me to solve the problem.
-## Week 5:
 
 
 # Santiago Gomez Alzate
