@@ -57,16 +57,21 @@ First of all, I couldn't go to class, so it was a little difficult to get up to 
 ### **What did I do?**
 As a team we were able to make the project idea clear, this being a system that would help a small neighborhood vendor maximize their reach. I was able to give ideas on how to implement data analytics in the project. I was also able to define a part of the functional requirements of the system.
 ### **What I am going to do?**
+I'm going to learn more about Django, given how necessary it will be in our project. I'm going to help my team to define the other specific things we need for the project and for the deliverable.
 ### Are there any obstacles in the way?
 ## Week 4:
 ### **What did I do?**
+I was able to establish restrictions for the use of the system by the different actors. As for the part of product recommendation, a perhaps inefficient way to do the process, is to make a customer's liking for a product and indirectly start at 0 or neutral, and as the corresponding feedback is given, increase or decrease and I get the recommendation of this. We defined practically all the functional requirements along with some non-functional requirements of our system. We talked with the teacher to solve some doubts. 
 ### **What I am going to do?**
+We started as a team to advance in a good part of deliverable number 1. Especially to pass the requirements that are almost ready. I am going to advance especially the points 1 of the deliverable, and in an auxiliary way the points 2 and 3. We are going to improve the class model to make it an efficient and concise system.
 ### Are there any obstacles in the way?
+It is still difficult to perfect the correct class model for the database, as there is discussion between what should go and what should not. Some points of the deliverable are a bit confusing
 ## Week 5:
 ### **What did I do?**
-Hice algunos avances en el entregable 
+I did with my work team the rest of the missing points of the deliverable, the video, and other diagrams, we have also discussed from small to big details of the project, many times we have reached consensus and we feel that this makes our project better and better.
 ### **What I am going to do?**
-Voy a colaborar 
+I will support the first deliverable of the work with my team, more than the fact that we are doing well, I hope to receive adequate feedback to improve what we are doing.
 ### Are there any obstacles in the way?
+It is difficult to know the proper way to make an effective product recommendation algorithm, I will ask Prof. Paola about it.
 
 
