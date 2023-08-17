@@ -210,6 +210,16 @@ Administration information: Only the admin can join into the panel and see the r
 
 ### d) Data entities and their relationships:
 
+Categories is in relation with products
+Company is in relation with products and bill
+Product is in relation with shopping car
+shopping car is in relation with bill
+Customer is in relation with shopping car
+payment method is in relation with shopping car
+
+
+
+
 ### e) Integrity constraints:
 - **Email** Must to be with the specific domain
 - **Quantity** Can’t be a negative value
@@ -230,5 +240,7 @@ The system must have data analysis to provide information to the web application
 The system must have a responsive design.
 
 # 4. Video
+
+https://youtu.be/B_AJVSEwxtM
 
 # 5. Project management
