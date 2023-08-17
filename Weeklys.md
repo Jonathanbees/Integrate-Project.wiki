@@ -23,12 +23,12 @@ The obstacle is that we are not sure of the scope of the project because there a
 ## Week 5:
 
 
-# Juan Jose Restrepo Hernandez:
+# Juan Jose Restrep Hernandez:
 ## Week 2:
 ### **What I am going to do?**
+During this week, I discuss and decide with my team the project idea. And learn a few about how to use Django and HTML
 ### Are there any obstacles in the way?
-What did I do? In this week, I discuss and decide with my team the project idea.
-What am I going to do? organize and structure problem-related information in a share document.
+The only obstacle is that we are going to use Django to create the project and I don't know how to program in HTML
 
 ## Week 3:
 ### **What did I do?**
