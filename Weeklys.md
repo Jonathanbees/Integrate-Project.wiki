@@ -32,11 +32,18 @@ The only obstacle is that we are going to use Django to create the project and I
 
 ## Week 3:
 ### **What did I do?**
+I did some research on Functional Requirements and provided functionalities for the project to implementation. Also, I watched some videos about Django and HTML to understand better its use.
 ### **What I am going to do?**
+I completed the requirements statement and finish de workshop about Django that the teacher assign us in class.
 ### Are there any obstacles in the way?
-What did I do? I did some research of the Functional Requirements, and provided functionalities for the project to implementation.
-What am I going to do? My upcoming tasks is finalize the Functional Requirements with my team.
+Although I have some problems with the installation of some programs while doing the workshop the coding part was all perfect thanks to the videos a saw during the week 
 ## Week 4:
+### **What did I do?**
+I tried to overtake most of the workshop part B as I could but I have some problems so I wait till the class to ask the teacher for some help, and also, work on the project with my team.
+### **What I am going to do?**
+Try to finish part B of the workshop and learn more about the use of Django.
+### Are there any obstacles in the way?
+I still have problems with part B so I'll talk with the monitor to see if he can help me to solve the problem.
 ## Week 5:
 
 
