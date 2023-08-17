@@ -201,6 +201,10 @@ Categories information: Use frecuently each time the customer explore the webpag
 ### d) Data entities and their relationships:
 
 ### e) Integrity constraints:
+- **Email** Must to be with the specific domain
+- **Quantity** Can’t be a negative value
+- **Price** Can’t be a negative value
+- **Password** Must have at least 8 characters
 
 ### f) Data retention requirements:
 ## 3.6. Design constraints
