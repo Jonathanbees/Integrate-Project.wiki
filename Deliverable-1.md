@@ -175,6 +175,18 @@ PR04: The system must kick the user from the payment process if the time it take
 
 ## 3.5. Logical database requirements
 
+### a) Types of information used by various functions:
+Customer's information:(Name, username, email, password, phone number)
+
+### b) Frequency of use:
+
+### c) Accessing capabilities:
+
+### d) Data entities and their relationships:
+
+### e) Integrity constraints:
+
+### f) Data retention requirements:
 ## 3.6. Design constraints
 
 The system must be a web application developed in HTML, CSS, JS, Python and Django and using libraries according to it.
