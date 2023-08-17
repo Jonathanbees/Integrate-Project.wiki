@@ -210,12 +210,17 @@ Administration information: Only the admin can join into the panel and see the r
 
 ### d) Data entities and their relationships:
 
-Categories is in relation with products
-Company is in relation with products and bill
-Product is in relation with shopping car
-shopping car is in relation with bill
-Customer is in relation with shopping car
-payment method is in relation with shopping car
+- **Categories** is in relation with products
+
+- **Company** is in relation with products and bill
+
+- **Product** is in relation with shopping car
+
+- **Shopping** car is in relation with bill
+
+- **Customer** is in relation with shopping car
+
+- **Payment method** is in relation with shopping car
 
 
 
