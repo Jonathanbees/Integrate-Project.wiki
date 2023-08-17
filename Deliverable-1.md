@@ -187,7 +187,9 @@ Categorie's information:(Name)
 
 Store's information:(Rut, name, phone, email, description, address)
 
-Shpping car's information:(Product Ids, customer Id, subtotal, payment method)
+Shopping car's information:(Product Ids, customer Id, subtotal, payment method)
+
+Administration information: (user, password)
 
 ### b) Frequency of use:
 
@@ -197,8 +199,14 @@ Shopping car information: Use frecuently by each time the customer makes a purch
 
 Categories information: Use frecuently each time the customer explore the webpage
 
+Administration information: Use each time the admin join into the panel to manage the products and see the registers
+
 
 ### c) Accessing capabilities:
+
+Customers: Customers can explore and list the productos into a shopping card and then, buy it
+
+Administration information: Only the admin can join into the panel and see the registers of each table, like products, categories, users
 
 ### d) Data entities and their relationships:
 
