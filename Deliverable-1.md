@@ -80,13 +80,13 @@ The system will connect to the users' database through the HTTPS protocol, which
 The software doesn´t have an external interface
 
 ## 3.2. Functions
-RF01: The system shall allow users to access their accounts through a login process.
+RF01: The system shall provide the buyer with the ability to access to its account through a username and a password. /ejemplo 1
 
-RF02: The system shall enable user registration through a registration form.
+RF02: The system shall provide the buyer with the ability to access to create an account through a name, email, username, and a password. /ejemplo 2
 
 RF03: The system shall create an interface that effectively displays the available products in the store.
 
-RF04: The system shall implement a user classification system based on roles to customize the user experience.
+RF04: The system shall implement a user classification system based on roles to customize the user experience. //cambiar esto
 
 RF05: The system should design functionality to categorize products into defined categories.
 
@@ -100,7 +100,7 @@ RF09: The system should implement functionality that allows users to adjust quan
 
 RF10: The system should design a feature that enables users to remove selected products from the shopping cart.
 
-RF11: The system could provide personalized product recommendations based on the user's past purchase history. These recommendations should assist users in discovering relevant products that align with their interests.
+RF11: The system could provide personalized product recommendations based on the user's past purchase history. These recommendations should assist users in discovering relevant products that align with their interests. //este es automático
 
 RF12:The system could analyze user interactions and behavior to generate suggestions for related or similar products. These suggestions will enhance the user's shopping experience by presenting options that are likely to be of interest, encouraging further exploration and potential purchases.
 
