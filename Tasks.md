@@ -8,8 +8,7 @@
 <img width="755" alt="image" src="https://github.com/Jonathanbees/Integrate-Project/assets/106133874/6f16134b-c7be-42d0-a621-1d38ff5c2a94">
 
 # Entity-Relation Diagram
-![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/243c8812-a0c9-4c19-8534-2e8f477bc9c9)
-![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/16238ac0-279f-40c3-a3f8-f991d525b6f6)
-
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/95257149/4238f2fe-8a7e-49ab-b88d-4b2e555a8d03)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/95257149/a30c6153-9da0-4db5-b73e-af295f3829d3)
 
 
