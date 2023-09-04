@@ -80,75 +80,61 @@ The system will connect to the users' database through the HTTPS protocol, which
 The software doesn´t have an external interface
 
 ## 3.2. Functions
-RF01: The system shall provide the buyer with the ability to access to its account through a username and a password. /ejemplo 1
+RF01: The system shall provide the user with the ability to choose its account type to access it.
 
-RF02: The system shall provide the buyer with the ability to access to create an account through a name, email, username, and a password. /ejemplo 2
+RF02: The system shall provide the user with the ability to access to its account through a username and a password. 
 
-RF03: The system shall create an interface that effectively displays the available products in the store.
+RF03: The system shall provide the buyer with the ability to access to create an account through a name, email, username, and a password.
 
-RF04: The system shall implement a user classification system based on roles to customize the user experience. //cambiar esto
+RF04: The system should provide the buyer with the ability to manage its account. This includes reading, updating, deleting personal account data (name, password, and email), and deleting its account.
 
-RF05: The system should design functionality to categorize products into defined categories.
+RF05: The system shall provide the seller with the ability to manage the categories. This includes creating, updating, reading, and deleting them.
 
-RF06: The system should incorporate a search feature that enables users to search for products using keywords.
+RF06: The system shall provide the seller with the ability to manage the products. This includes creating, reading, updating, and deleting products over the next attributes: Name, purchase price, sale price, available quantity, category, tags, image, description, and expiration date.
 
-RF07: The system could develop an option that allows users to add products to a personal wish list.
+RF07: The system should provide the seller with the ability of classify products into defined categories.
 
-RF08: The system shall create a system that enables users to add products to a virtual shopping cart.
+RF08: The system shall display the products available in the store, in the first view for each product will be displayed an image, name, quantity sold, and price.
 
-RF09: The system should implement functionality that allows users to adjust quantities of products in the cart.
+RF09: The system shall provide the buyer with the ability to see more information about a product. To this end, when the buyer clicks on a product to get more information about it, the system shall show a single page for the product, and display main and secondary details such as image, name, price, star rating, available quantity, description, and reviews from other buyers.
 
-RF10: The system should design a feature that enables users to remove selected products from the shopping cart.
+RF10: The system should provide the buyer with the ability to search for products using keywords.
 
-RF11: The system could provide personalized product recommendations based on the user's past purchase history. These recommendations should assist users in discovering relevant products that align with their interests. //este es automático
+RF11: The system shall provide the buyer with the ability to add products to a virtual shopping cart.
 
-RF12:The system could analyze user interactions and behavior to generate suggestions for related or similar products. These suggestions will enhance the user's shopping experience by presenting options that are likely to be of interest, encouraging further exploration and potential purchases.
+RF12: The system should provide the buyer with the ability to adjust quantities of the products in the cart.
 
-RF13: The system shall develop an option that allows users to choose their preferred payment method.
+RF13: The system should provide the buyer with the ability to remove selected products from the shopping cart.
 
-RF14: The system shall create a payment system that enables users to finalize the purchase of products in the cart.
+RF14: If the buyer wants to pay what there are in the shopping cart by clicking the button “to pay”, then the system shall create an order and wait for the payment confirmation. 
 
-RF15: The system could implement a rating system that allows users to evaluate the products they have purchased.
+RF15: The system shall provide the buyer with the ability to choose their preferred payment method.
 
-RF16: The system shall be able to add store attributes.
+RF16: The system shall confirm the order of products if and only if the payment is approved. 
 
-RF17: The system shall be able to create new products.
+RF17: If the seller is offline, the system could notify the seller by email when a purchase be completed.
 
-RF18: The system shall be able to read the products.
+RF18: In case an order is confirmed, and the seller is offline, the system shall provide the seller with the ability to confirm the purchase. This action shall be performed when the seller is online.
 
-RF19: The system shall be able to update products.
+RF19: The system shall provide the buyer with the ability to view its purchase history.
 
-RF20: The system shall be able to delete products.
+RF20: The system shall provide the buyer with the ability to view the purchase invoice. This last one shall include the buyer’s name, list of products, value paid with the transaction date, the rut and the logo of the store.
 
-RF21: The system shall be able to create new users.
+RF21: The system should provide the buyer with the ability to add products to a personal wish list.
 
-RF22: The system shall be able to read the users.
+RF22: The system could provide the buyer with the ability to evaluate the products they have purchased by means of a star rating from 1 to 5.
 
-RF23: The system shall be able to update users.
+RF23: After the buyer is registered, the system could show the buyer personalized product recommendations based on its past purchase history, reviews, and desires. These recommendations should assist users in discovering relevant products that align with their interests.
 
-RF24: The system shall be able to delete users.
+RF24: The system could provide the seller with the ability to edit the store attributes (for example, contact number, address, and schedule).
 
-RF25: The system shall be able to create new categories.
+RF25: The system could provide the buyer with the ability to send a message to the seller through a form.
 
-RF26: The system shall be able to read the categories.
+RF26: The system shall manage efficiently manages user permissions.
 
-RF27: The system shall be able to update categories.
+RF27: The system could provide the seller with the ability to view graphics and information relevant for the seller. More specifically, this is based in information about the most and least sold products, and categories.
 
-RF28: The system shall be able to delete categories.
-
-RF29: The system shall be able to create new clients.
-
-RF30: The system shall be able to read the clients.
-
-RF31: The system shall be able to update clients.
-
-RF32: The system shall be able to delete clients.
-
-RF33: The system could create a contact form to facilitate communication between the client and the seller.
-
-RF34: The system shall implement a system that efficiently manages user permissions.
-
-RF35: The system could incorporate a feature that displays relevant graphs for the administrator.
+RF28: The system could offer to the buyer products close to expiration, with a discount. These are products whose expiration date is up to 20 days after the current date and could be offered with a discount, the discount price will be (purchase price+((sale price - purchase price) *0.2).
 
 ## 3.3. Usability requirements
 
