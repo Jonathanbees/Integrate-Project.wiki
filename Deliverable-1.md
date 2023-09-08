@@ -80,13 +80,14 @@ The system will connect to the users' database through the HTTPS protocol, which
 The software doesn´t have an external interface
 
 ## 3.2. Functions
-RF01: The system shall provide the user with the ability to choose its account type to access it.
 
-RF02: The system shall provide the user with the ability to access to its account through a username and a password. 
+RF01: The system shall provide the user with the ability to access to its account through a username and a password. 
 
-RF03: The system shall provide the buyer with the ability to access to create an account through a name, email, username, and a password.
+RF02: The system shall provide the buyer with the ability to access to create an account through a name, email, username, and a password.
 
-RF04: The system should provide the buyer with the ability to manage its account. This includes reading, updating, deleting personal account data (name, password, and email), and deleting its account.
+RF03: The system should provide the buyer with the ability to manage its account. This includes reading, updating, deleting personal account data (name, password, and email).
+
+RF04: The system should provide the buyer with the ability to deleting its account.
 
 RF05: The system shall provide the seller with the ability to manage the categories. This includes creating, updating, reading, and deleting them.
 
