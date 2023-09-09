@@ -2,6 +2,10 @@
 ## 1.1 Deployment diagram
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/6049a759-58bd-4d77-ba98-8b5df22def0e)
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/2704035b-fe85-47f7-a91d-5824aa467a9e)
+https://lucid.app/lucidchart/96810474-2132-4f3b-a926-0bef9fbb1106/edit?viewport_loc=-674%2C-1156%2C2368%2C1246%2C0_0&invitationId=inv_47a956e2-a5a6-4b6f-af6d-40959ec9c0e4
 ## 1.2 Component diagram
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/1344c51a-c51d-42dc-a62e-dc9dd9c8af11)
+https://lucid.app/lucidchart/9a23f4e1-95f6-4c78-b47e-ebfcf5064df9/edit?viewport_loc=-542%2C1172%2C3497%2C1557%2C0_0&invitationId=inv_70e8c7d4-70f8-44fa-a207-c9261c38aec1
+## 1.3 Data model
+
 
