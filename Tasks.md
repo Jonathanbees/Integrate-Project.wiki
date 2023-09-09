@@ -9,7 +9,9 @@
 
 # Entity-Relation Diagram
 
-![image](https://github.com/Jonathanbees/Integrate-Project/assets/95257149/f8d34e9c-f338-4b53-afe3-ace91a2fdd63)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/827d279f-832f-49e8-a7bc-5356ca16a344)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/5555f57e-df0d-45eb-98e3-0e641493f13c)
+
 
 
 
