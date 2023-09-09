@@ -7,5 +7,6 @@ https://lucid.app/lucidchart/96810474-2132-4f3b-a926-0bef9fbb1106/edit?viewport_
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/1344c51a-c51d-42dc-a62e-dc9dd9c8af11)
 https://lucid.app/lucidchart/9a23f4e1-95f6-4c78-b47e-ebfcf5064df9/edit?viewport_loc=-542%2C1172%2C3497%2C1557%2C0_0&invitationId=inv_70e8c7d4-70f8-44fa-a207-c9261c38aec1
 ## 1.3 Data model
-
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/827d279f-832f-49e8-a7bc-5356ca16a344)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/5555f57e-df0d-45eb-98e3-0e641493f13c)
 
