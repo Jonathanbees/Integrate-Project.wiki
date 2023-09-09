@@ -1,3 +1,4 @@
 # 1.Architecture and Data
 ## 1.1 Deployment diagram
-![](C:\Users\Jonathan\Desktop\EAFIT\Semestre 5\Proyecto integrador\Deployment diagram)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/6049a759-58bd-4d77-ba98-8b5df22def0e)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/2704035b-fe85-47f7-a91d-5824aa467a9e)
