@@ -21,6 +21,9 @@ https://lucid.app/lucidchart/9a23f4e1-95f6-4c78-b47e-ebfcf5064df9/edit?viewport_
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/34f454f5-e278-471e-b4e7-4dc43ec4b55c)
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/a7dc8fa2-1c3d-4e99-8dd7-4054a7eb7b1e)
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/64b0e2e9-3912-46f4-b3cc-8237fb1b9ba6)
+### Product detail
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/b41d1759-05b1-4da0-a08d-e0df47da88cd)
+
 
 ### Admin
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/22a13a23-02f2-4480-8700-73d5024f44a2)
