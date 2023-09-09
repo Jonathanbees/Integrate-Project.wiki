@@ -13,4 +13,11 @@ https://lucid.app/lucidchart/9a23f4e1-95f6-4c78-b47e-ebfcf5064df9/edit?viewport_
 # 2. Mockups:
 ### Products interface
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/34f454f5-e278-471e-b4e7-4dc43ec4b55c)
-![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/fb8e7ba7-0dd8-457a-9d9e-2073a47cc094)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/a7dc8fa2-1c3d-4e99-8dd7-4054a7eb7b1e)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/64b0e2e9-3912-46f4-b3cc-8237fb1b9ba6)
+
+### Admin
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/22a13a23-02f2-4480-8700-73d5024f44a2)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/3ed44157-7be9-4ec5-baaf-1cc949d18473)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/28eaa7e8-1400-4b75-bbe2-b1449a6f735b)
+
