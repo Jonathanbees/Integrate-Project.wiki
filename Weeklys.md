@@ -20,8 +20,47 @@ I am going to do the class diagram to understand the architecture of the system 
 ### Are there any obstacles in the way?
 The obstacle is that we are not sure of the scope of the project because there are several ideas to improve it
 ## Week 4:
+### **What did I do?**
+In the week, i shared the boostrap template that we started to work on
+### **What am I going to do?**
+Im going to adapt the template with the django code to work on, and then, change each field that the team want 
+### Are there any obstacles in the way?
+There is no obstacles yet
 ## Week 5:
-
+### **What did I do?**
+In the week, i worked on into the model of the database and try functionalities with a library called jazzmin to make the admin page beauty
+### **What am I going to do?**
+Im going to work into the database model and started to create some functionalities in the shop interface, like show the products
+### Are there any obstacles in the way?
+There is no obstacles yet
+## Week 6:
+### **What did I do?**
+In the week, i worked on the database model making it larger and specific
+### **What am I going to do?**
+Im going to do the corrections into the database and the admin models and try the CRUD functionalities since the admin page
+### Are there any obstacles in the way?
+Sometimes organize the ideas of each member to create the database model is hard, but im going to listen each of them
+## Week 6:
+### **What did I do?**
+In the week, i worked on the database model making it larger and specific
+### **What am I going to do?**
+Im going to do the corrections into the database and the admin models and try the CRUD functionalities since the admin page
+### Are there any obstacles in the way?
+Sometimes organize the ideas of each member to create the database model is hard, but im going to listen each of them
+## Week 7:
+### **What did I do?**
+In the week, i worked with the interface functionalities once the database model is completed, like the function to show products and search it
+### **What am I going to do?**
+Im going to do the corrections into the interface of each product to make it more atractive
+### Are there any obstacles in the way?
+There are no obstacles yet
+## Week 8:
+### **What did I do?**
+In the week, i worked with the interface functionalities adding the categories template and vinculate it with the products filtering by each category
+### **What am I going to do?**
+Im going to correct some interface errors, like the language of the footer
+### Are there any obstacles in the way?
+There are no obstacles yet
 
 # Juan Jose Restrep Hernandez:
 ## Week 2:
@@ -81,5 +120,25 @@ I did with my work team the rest of the missing points of the deliverable, the v
 I will support the first deliverable of the work with my team, more than the fact that we are doing well, I hope to receive adequate feedback to improve what we are doing.
 ### Are there any obstacles in the way?
 It is difficult to know the proper way to make an effective product recommendation algorithm, I will ask Prof. Paola about it.
+## Week 6:
+### **What did I do?**
 
+### **What am I going to do?**
+
+### Are there any obstacles in the way?
+
+## Week 7:
+### **What did I do?**
+In the week, i worked with the interface functionalities once the database model is completed, like the function to show the detail of the products
+### **What am I going to do?**
+Im going to do some corrections into the detail product and add some products to show in the interface
+### Are there any obstacles in the way?
+There are no obstacles yet
+## Week 8:
+### **What did I do?**
+In the week, i worked with the interface functionalities adding the categories template and vinculate it with the products filtering by each category
+### **What am I going to do?**
+Im going to correct some interface errors
+### Are there any obstacles in the way?
+There are no obstacles yet
 
