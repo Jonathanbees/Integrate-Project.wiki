@@ -42,11 +42,11 @@ Im going to do the corrections into the database and the admin models and try th
 Sometimes organize the ideas of each member to create the database model is hard, but im going to listen each of them
 ## Week 7:
 ### **What did I do?**
-In the week, i worked on the database model making it larger and specific
+In the week, i worked on the database model integrating all of it into the models and admin page
 ### **What am I going to do?**
-Im going to do the corrections into the database and the admin models and try the CRUD functionalities since the admin page
+Im going to do the corrections into the database and work on the functionalities with the interface, like adding buttons
 ### Are there any obstacles in the way?
-Sometimes organize the ideas of each member to create the database model is hard, but im going to listen each of them
+There is no obstacles
 ## Week 8:
 ### **What did I do?**
 In the week, i worked with the interface functionalities once the database model is completed, like the function to show products and search it
