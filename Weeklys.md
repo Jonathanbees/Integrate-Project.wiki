@@ -56,26 +56,26 @@ Im going to do the corrections into the interface of each product to make it mor
 There are no obstacles yet
 ## Week 9:
 ### **What did I do?**
-In the week, i worked with the interface functionalities adding the categories template and vinculate it with the products filtering by each category
+In the week, I worked with the interface functionalities adding the categories template and vinculate it with the products filtering by each category
 ### **What am I going to do?**
-Im going to correct some interface errors, like the language of the footer
+I'm going to correct some interface errors, like the language of the footer
 ### Are there any obstacles in the way?
 There are no obstacles yet
 
 # Juan Jose Restrep Hernandez:
 ## Week 2:
 ### **What I am going to do?**
-During this week, I discuss and decide with my team the project idea. And learn a few about how to use Django and HTML
+During this week, I'm going to discuss and decide with my team the project idea. And learn a few about how to use Django and HTML
 ### Are there any obstacles in the way?
 The only obstacle is that we are going to use Django to create the project and I don't know how to program in HTML
 
 ## Week 3:
 ### **What did I do?**
-I did some research on Functional Requirements and provided functionalities for the project to implementation. Also, I watched some videos about Django and HTML to understand better its use.
+I did some research on Functional Requirements and provided functionalities for the project to be implemented. Also, I watched some videos about Django and HTML to understand better its use.
 ### **What I am going to do?**
 I completed the requirements statement and finish de workshop about Django that the teacher assign us in class.
 ### Are there any obstacles in the way?
-Although I have some problems with the installation of some programs while doing the workshop the coding part was all perfect thanks to the videos a saw during the week 
+Although I had some problems with the installation of some programs while doing the workshop the coding part was all perfect thanks to the videos I saw during the week 
 
 ## Week 4:
 ### **What did I do?**
@@ -87,51 +87,44 @@ I have some problems so I wait till the class to ask the teacher for some help
 
 ## Week 5:
 ### **What did I do?**
-I work a lot on the project, especially on the requirements and the rest of the items.
+I worked a lot on the project, especially on the requirements and the rest of the items.
 ### **What I am going to do?**
 Try to finish part B of the workshop and keep working on the project to have everything done for the first delivery.
 ### Are there any obstacles in the way?
 I still have problems with part B so I'll talk with the monitor to see if he can help me to solve the problem.
 
 ## Week 6:
-**What I did:**
+### **What did I do?**
 Last week, I worked on expanding our database model, making it bigger and more specific.
-
-**What's next:**
+### **What I am going to do?**
 I'll be fixing things in the database and admin models and trying out the CRUD functions on the admin page.
-
-**Challenges:**
+### Are there any obstacles in the way?
 Sometimes, it's a bit tough to organize everyone's ideas for the database model, but I'll make sure to listen to everyone.
 
 ## Week 7:
-**What I did:**
+### **What did I do?**
 I continued working on the database model, making it more extensive and detailed.
-
-**What's next:**
+### **What I am going to do?**
 Next week, I'm planning to make necessary corrections to the database and admin models and experiment with CRUD functions on the admin page.
-
-**Challenges:**
+### Are there any obstacles in the way?
 Coordinating ideas with the team for the database model can be a bit tricky, but I'm committed to listening to everyone's input.
 
 ## Week 8:
-**What I did:**
+### **What did I do?**
 This past week, I shifted my focus to working on the user interface, especially after finishing the database model. I added features like product displays and search functionality.
-
-**What's next:**
+### **What I am going to do?**
 In the upcoming week, I'll work on making the product interfaces more attractive and user-friendly.
-
-**Challenges:**
+### Are there any obstacles in the way?
 Fortunately, there haven't been any major problems.
 
 ## Week 9:
-**What I did:**
+### **What did I do?**
 In Week 9, I concentrated on improving the user interface by adding a category template and connecting it to product filtering by category.
-
-**What's next:**
+### **What I am going to do?**
 In the next week, I'll fix small interface issues, like the language used in the footer, to ensure a smooth user experience.
-
-**Challenges:**
+### Are there any obstacles in the way?
 Thankfully, there haven't been any significant obstacles so far.
+
 # Santiago Gomez Alzate
 ## Week 2:
 ### **What am I going to do?**
