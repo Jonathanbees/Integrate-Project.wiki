@@ -93,7 +93,45 @@ Try to finish part B of the workshop and keep working on the project to have eve
 ### Are there any obstacles in the way?
 I still have problems with part B so I'll talk with the monitor to see if he can help me to solve the problem.
 
+## Week 6:
+**What I did:**
+Last week, I worked on expanding our database model, making it bigger and more specific.
 
+**What's next:**
+I'll be fixing things in the database and admin models and trying out the CRUD functions on the admin page.
+
+**Challenges:**
+Sometimes, it's a bit tough to organize everyone's ideas for the database model, but I'll make sure to listen to everyone.
+
+## Week 7:
+**What I did:**
+I continued working on the database model, making it more extensive and detailed.
+
+**What's next:**
+Next week, I'm planning to make necessary corrections to the database and admin models and experiment with CRUD functions on the admin page.
+
+**Challenges:**
+Coordinating ideas with the team for the database model can be a bit tricky, but I'm committed to listening to everyone's input.
+
+## Week 8:
+**What I did:**
+This past week, I shifted my focus to working on the user interface, especially after finishing the database model. I added features like product displays and search functionality.
+
+**What's next:**
+In the upcoming week, I'll work on making the product interfaces more attractive and user-friendly.
+
+**Challenges:**
+Fortunately, there haven't been any major problems.
+
+## Week 9:
+**What I did:**
+In Week 9, I concentrated on improving the user interface by adding a category template and connecting it to product filtering by category.
+
+**What's next:**
+In the next week, I'll fix small interface issues, like the language used in the footer, to ensure a smooth user experience.
+
+**Challenges:**
+Thankfully, there haven't been any significant obstacles so far.
 # Santiago Gomez Alzate
 ## Week 2:
 ### **What am I going to do?**
