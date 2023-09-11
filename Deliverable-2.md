@@ -30,5 +30,10 @@ https://lucid.app/lucidchart/9a23f4e1-95f6-4c78-b47e-ebfcf5064df9/edit?viewport_
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/3ed44157-7be9-4ec5-baaf-1cc949d18473)
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/28eaa7e8-1400-4b75-bbe2-b1449a6f735b)
 
+### Login and register
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/c2ff7d1f-1331-4bbc-a37c-90b488084191)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/7a3d1317-a408-4792-bf49-d8deb8b10a34)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/881d63f7-cf51-4729-b1d5-504d8404c99e)
+
 ### Video
 https://www.youtube.com/watch?v=lcg4SMry3vw
