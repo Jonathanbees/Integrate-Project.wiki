@@ -153,23 +153,32 @@ I will support the first deliverable of the work with my team, more than the fac
 It is difficult to know the proper way to make an effective product recommendation algorithm, I will ask Prof. Paola about it.
 ## Week 6:
 ### **What did I do?**
-
+We did the presentation of what we had in the project. 
+I got the advice I wanted from the professor, in which she gave me the advice, not to look first at how to work with the buyer behavior information, but to look at what we wanted to do with that data to know first hand what fields we should capture. 
+I discussed this information with my team
 ### **What am I going to do?**
-
-### Are there any obstacles in the way?
-
+I am going to modify with my team some tables in the relational model and in the database in order to implement the professor's recommendation. 
+We are going to connect what is in the database with the view.
+Let's assign ourselves the main requirements so we can start working on them.### Are there any obstacles in the way?
+For the moment, none.
 ## Week 7:
 ### **What did I do?**
-In the week, i worked with the interface functionalities once the database model is completed, like the function to show the detail of the products
+Together with my team, we restructured the models a little bit.
+We assigned what everyone will have to do.
+I supported in the creation of deployment diagrams and components.
 ### **What am I going to do?**
-Im going to do some corrections into the detail product and add some products to show in the interface
-### Are there any obstacles in the way?
-There are no obstacles yet
+I'm going to work on the product details part, this will allow to see a chosen product in more detail, and with most of its data exposed.
+I am going to make the pitch for the video that pertains to the delivery.
+### **Are there any obstacles in the way?**
+There are things in the diagrams that we are not so sure about, we have noticed that the admin panel that comes with Django, will display the names in English, which is not good at all because of the audience we are targeting.
 ## Week 8:
 ### **What did I do?**
-In the week, i worked with the interface functionalities adding the categories template and vinculate it with the products filtering by each category
+I was able to finish the assigned requirement, I did the carousel view of the store. In addition to this, I helped my team on the registration functionality, and other details of the page.
+I helped to populate the database with more products.
+I made with my team, the video evidence.
 ### **What am I going to do?**
-Im going to correct some interface errors
+Next week I am going to support with my team what we have done so far, I hope to receive a good critique.
+I will continue to work on advancing sprint 3.
 ### Are there any obstacles in the way?
-There are no obstacles yet
+Yes, sometimes it is difficult to coordinate as a team.
 
