@@ -40,21 +40,21 @@ In the week, i worked on the database model making it larger and specific
 Im going to do the corrections into the database and the admin models and try the CRUD functionalities since the admin page
 ### Are there any obstacles in the way?
 Sometimes organize the ideas of each member to create the database model is hard, but im going to listen each of them
-## Week 6:
+## Week 7:
 ### **What did I do?**
 In the week, i worked on the database model making it larger and specific
 ### **What am I going to do?**
 Im going to do the corrections into the database and the admin models and try the CRUD functionalities since the admin page
 ### Are there any obstacles in the way?
 Sometimes organize the ideas of each member to create the database model is hard, but im going to listen each of them
-## Week 7:
+## Week 8:
 ### **What did I do?**
 In the week, i worked with the interface functionalities once the database model is completed, like the function to show products and search it
 ### **What am I going to do?**
 Im going to do the corrections into the interface of each product to make it more atractive
 ### Are there any obstacles in the way?
 There are no obstacles yet
-## Week 8:
+## Week 9:
 ### **What did I do?**
 In the week, i worked with the interface functionalities adding the categories template and vinculate it with the products filtering by each category
 ### **What am I going to do?**
