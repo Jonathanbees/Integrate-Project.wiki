@@ -61,7 +61,18 @@ In the week, I worked with the interface functionalities adding the categories t
 I'm going to correct some interface errors, like the language of the footer
 ### Are there any obstacles in the way?
 There are no obstacles yet
-
+## Week 10
+### **What did I do?**
+### **What am I going to do?**
+### Are there any obstacles in the way?
+## Week 11
+### **What did I do?**
+### **What am I going to do?**
+### Are there any obstacles in the way?
+## Week 12
+### **What did I do?**
+### **What am I going to do?**
+### Are there any obstacles in the way?
 # Juan Jose Restrep Hernandez:
 ## Week 2:
 ### **What I am going to do?**
@@ -124,7 +135,18 @@ In Week 9, I concentrated on improving the user interface by adding a category t
 In the next week, I'll fix small interface issues, like the language used in the footer, to ensure a smooth user experience.
 ### Are there any obstacles in the way?
 Thankfully, there haven't been any significant obstacles so far.
-
+## Week 10
+### **What did I do?**
+### **What am I going to do?**
+### Are there any obstacles in the way?
+## Week 11
+### **What did I do?**
+### **What am I going to do?**
+### Are there any obstacles in the way?
+## Week 12
+### **What did I do?**
+### **What am I going to do?**
+### Are there any obstacles in the way?
 # Santiago Gomez Alzate
 ## Week 2:
 ### **What am I going to do?**
@@ -181,4 +203,25 @@ Next week I am going to support with my team what we have done so far, I hope to
 I will continue to work on advancing sprint 3.
 ### Are there any obstacles in the way?
 Yes, sometimes it is difficult to coordinate as a team.
-
+## Week 10
+### **What did I do?**
+En la exposición la página expuse la seccion de bienvenida y la sección de detalles del producto, considero que nos fue bien.
+### **What am I going to do?**
+Hay cosas que debemos empezar a implementar, hemos determinado en equipo de que las siguientes secciones y funcionalidades tendrán que ver con ofertas, carrito de compras, y lista de deseos. Por mi parte voy a empezar a realizar las ofertas, en este caso, basadas en los productos con fechas de expiración cercanas
+### Are there any obstacles in the way?
+Hasta hora, todo marcha bien, no hay obstaculos relevantes.
+## Week 11
+### **What did I do?**
+I have already made a prototype of what will be the offers of products about to expire, at least, for the moment, an offer section is presented on the main page and in the store and product section the offer is also shown.
+### **What am I going to do?**
+I am going to start with my team to fine tune the delivery details, on the diagrams and branding aspects of the product.
+### Are there any obstacles in the way?
+It was a little difficult to figure out how to get the discounts reflected, but in the end with persistence and a little creativity I was able to do it. Otherwise there are no major obstacles.
+## Week 12
+### **What did I do?**
+As a team, we had a mentoring session with Professor Paola in which we clarified aspects of deliverable 3, such as a value objective for the project based on analytics, and also reviewed details within the deliverable. 
+The cart section was not as easy as it seemed, at least technically, it was necessary for me to help my designated partner, Jonathan, to achieve a good performance of the cart.
+### **What am I going to do?**
+I'm going to polish up the views of the products that are about to expire, and I'm going to make those discounts reflect in the cart. I'm also going to try to make the functionality to edit quantities within the cart.
+### Are there any obstacles in the way?
+It is difficult to make progress on all the proposed sections for deliverable 3, it requires time and awareness from all team members.
