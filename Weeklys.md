@@ -205,11 +205,11 @@ I will continue to work on advancing sprint 3.
 Yes, sometimes it is difficult to coordinate as a team.
 ## Week 10
 ### **What did I do?**
-En la exposición la página expuse la seccion de bienvenida y la sección de detalles del producto, considero que nos fue bien.
+In the website exposition, I exposed the welcome section and the product details section, I think we did well.
 ### **What am I going to do?**
-Hay cosas que debemos empezar a implementar, hemos determinado en equipo de que las siguientes secciones y funcionalidades tendrán que ver con ofertas, carrito de compras, y lista de deseos. Por mi parte voy a empezar a realizar las ofertas, en este caso, basadas en los productos con fechas de expiración cercanas
+There are things we need to start implementing, we have determined as a team that the next sections and functionalities will have to do with offers, shopping cart, and wish list. For my part I am going to start making the offers, in this case, based on products with near expiration dates.
 ### Are there any obstacles in the way?
-Hasta hora, todo marcha bien, no hay obstaculos relevantes.
+So far, everything is going well, there are no relevant obstacles.
 ## Week 11
 ### **What did I do?**
 I have already made a prototype of what will be the offers of products about to expire, at least, for the moment, an offer section is presented on the main page and in the store and product section the offer is also shown.
