@@ -27,5 +27,4 @@
 # 4.2. Weekly Meetings
 
 
-
 # 4.3. Retrospective
