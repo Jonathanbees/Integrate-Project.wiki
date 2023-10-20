@@ -3,7 +3,7 @@
 ## 1.1. Deployment Diagram
 
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/08fdce62-8b97-4a94-8f10-8b839fdb0f28)
-![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/927e0791-dff3-47bb-8a87-8ddb17bd6613)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/c1c0da4f-fa94-4bd1-9965-a18f7add8077)
 
 
 1.2. Component Diagram
