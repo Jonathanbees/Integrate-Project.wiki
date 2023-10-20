@@ -9,27 +9,12 @@
 1.2. Component Diagram
 
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/7d0b58bd-85f6-47d5-a144-9d1ca834a29b)
-[Create a Component Diagram that depicts the software modules and their dependency relationships.
-Enhance the diagram by including a general architectural overview and providing descriptions for each
-module. Keep in mind that the implementation view should highlight the project's integration aspects.
-Develop this diagram using GenMyModel (or similar) while adhering to the graphical notation rules of
-UML.
-Guidelines and examples:
-https://www.youtube.com/watch?v=o5kOHVZ08o0
-https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-component-diagram/
-https://www.uml-diagrams.org/component-diagrams.html
-http://agilemodeling.com/artifacts/componentDiagram.htm
-https://www.lucidchart.com/pages/uml-component-diagram
-https://codeburst.io/software-architecture-the-difference-between-architecture-and-design-7936abdd5830
-https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013
-https://www.oreilly.com/programming/free/files/software-architecture-patterns.pdf]
+
 1.3. Data Model
-[Make a Relational Database Model (RDS) as a refined version of the domain model. This diagram
-should be designed using GenMyModel and adhere to the graphical notation rules for RDSs.
-Accompany the model with a data dictionary in which all elements of the data model are listed and
-briefly described
-Guidelines and examples:
-https://www.youtube.com/watch?v=6ey2CXVXpJ0&t=12s]
+
+
+
+
 2. Corporate Image
 [Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an
 isotype, logotype, logo, etc.), the Slogan, and screenshots of the main interfaces of the product in which it
