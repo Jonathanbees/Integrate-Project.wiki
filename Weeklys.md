@@ -82,6 +82,7 @@ I did some of the other function support to my partners, like the add to wishlis
 I am going to see how can i implement some of graphics into the admin panel to develop it into the sprint 4
 ### Are there any obstacles in the way?
 Maybe the way to develop it will be a little stressfull
+
 # Juan Jose Restrep Hernandez:
 ## Week 2:
 ### **What I am going to do?**
