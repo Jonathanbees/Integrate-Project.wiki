@@ -48,7 +48,7 @@
 https://github.com/Jonathanbees/Integrate-Project#readme
 
 # 4. Video
-
+[Video](https://youtu.be/zCz3ud7wODI)
 # 4.1. Backlog
 
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/fee36a0b-d21f-48e9-9f8d-c05bb81e08a0)
