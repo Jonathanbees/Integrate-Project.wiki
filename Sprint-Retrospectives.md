@@ -8,3 +8,17 @@
 ### What should we stop doing (process problems and bottlenecks)?
 - We must stop not having a relatively good pace during the development of the sprint, so that in the last week we are not overwhelmed by the tasks.
 - We should stop speculating too much on how to approach a problem, if we do not reach consensus on something it is good to take advantage of the possibility of a consultancy with the teacher.
+# Sprint 3
+### What should we continue to do (best practices)?
+
+- User-Centered Design: Keep focusing on user-centered design principles to enhance the user experience and make the software as intuitive as possible.
+- Effective Communication: Maintain effective communication within the development team to ensure everyone is on the same page and can work cohesively.
+
+### What should we start doing (process improvements)?
+
+- Feedback: Establish a formalized feedback with end-users to gather input for future updates and improvements.
+
+
+### What should we stop doing (process problems and bottlenecks)?
+
+- inefficiency of the time: We should stop doing some of the important things by the close finish dates, because that was stressful and sometimes the work didn´t been correctly developed
