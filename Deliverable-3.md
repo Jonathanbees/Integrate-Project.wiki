@@ -52,7 +52,7 @@ https://github.com/Jonathanbees/Integrate-Project#readme
 # 4.1. Backlog
 
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/fee36a0b-d21f-48e9-9f8d-c05bb81e08a0)
-https://github.com/users/Jonathanbees/projects/1
+[Link to Backlog](https://github.com/users/Jonathanbees/projects/1)
 
 # 4.2. Weekly Meetings
 
