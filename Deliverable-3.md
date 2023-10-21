@@ -50,3 +50,6 @@ https://github.com/users/Jonathanbees/projects/1
 https://github.com/Jonathanbees/Integrate-Project/wiki/Weeklys
 
 # 4.3. Retrospective
+
+- The structure of the project, like the view of page, each function and all of that, are well implemented to achieve the solution of the initial problem
+- The thing that we have to improve, is to implement more functions to the admin panel, like showing graphics that will be useful to take decisions of the store and the products that it have
