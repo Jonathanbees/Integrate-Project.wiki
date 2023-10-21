@@ -32,6 +32,8 @@
 
 ### Palette
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/ed51ba3c-619f-49da-a38f-41c393d19468)
+### Slogan
+#### "Tu tienda de confianza, a unos clicks de de distancia"
 
 ### Main images
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/58eb82cf-b537-4aec-8a35-7b97a26754d7)
@@ -40,8 +42,7 @@
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/73e99413-68de-48b5-8299-3bf74f553ea5)
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/f3fcc927-c5eb-4492-b5c4-75852f23d795)
 
-### Slogan
-#### "Tu tienda de confianza, a unos clicks de de distancia"
+
 
 
 
