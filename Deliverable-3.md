@@ -35,10 +35,10 @@ The logo is a shopkeeper's store because the principal objective of the page is 
 ### Palette
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/ed51ba3c-619f-49da-a38f-41c393d19468)
 
-The colors of the store is to try to view the page with freshness, quality of the products and an intuitive interface to every type of people
-
+The colors of the store, with green hues, were chosen to reflect the freshness of the products, inspire confidence and also a sense of sustainability and economy.
 ### Slogan
 #### "Tu tienda de confianza, a unos clicks de de distancia"
+There is nothing better than knowing that that little neighborhood store, the one you go to with so much confidence, and the one you are so fond of, is just a few clicks away. This is expected to inspire in the buyer a feeling of familiarity with the website.
 
 ### Main images
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/58eb82cf-b537-4aec-8a35-7b97a26754d7)
@@ -55,7 +55,7 @@ The colors of the store is to try to view the page with freshness, quality of th
 
 # 3. Repository
 
-https://github.com/Jonathanbees/Integrate-Project#readme
+[Readme](https://github.com/Jonathanbees/Integrate-Project#readme)
 
 # 4. Video
 [Video](https://youtu.be/zCz3ud7wODI)
