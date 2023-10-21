@@ -145,18 +145,31 @@ In Week 9, I concentrated on improving the user interface by adding a category t
 In the next week, I'll fix small interface issues, like the language used in the footer, to ensure a smooth user experience.
 ### Are there any obstacles in the way?
 Thankfully, there haven't been any significant obstacles so far.
-## Week 10
+
+## Week 10:
 ### **What did I do?**
+I worked on improving the website, giving a fresh look to the welcome section and product details.
 ### **What am I going to do?**
+In the upcoming phase, we are focusing on deals, the shopping cart, and wishlists. My role is to create offers for products with upcoming expiration dates.
 ### Are there any obstacles in the way?
-## Week 11
+So far, everything is going smoothly, and we haven't encountered any significant obstacles.
+
+## Week 11:
 ### **What did I do?**
+I created a prototype for soon-to-expire product offers, which are now visible on the main page and in the product section. It's looking good.
 ### **What am I going to do?**
+Next, I'll be working with the team to refine how we present this information and ensure it looks professional. This includes diagrams and maintaining our brand image.
 ### Are there any obstacles in the way?
-## Week 12
+Figuring out how to make those discounts appear was a bit challenging, but with some effort and creativity, we resolved it. No major issues at the moment.
+
+## Week 12:
 ### **What did I do?**
+As a team, we had a mentoring session with Professor Paola, where we clarified aspects of Deliverable 3, such as project goals based on analytics. The cart section turned out to be technically challenging, and I assisted my partner, Jonathan, to improve its performance.
 ### **What am I going to do?**
+I'm going to refine the views for products about to expire and make sure those discounts are displayed in the cart. Additionally, I'll attempt to implement the functionality for users to adjust quantities in the cart.
 ### Are there any obstacles in the way?
+Making progress on all the proposed sections for Deliverable 3 is demanding, requiring time and commitment from the entire team.
+
 # Santiago Gomez Alzate
 ## Week 2:
 ### **What am I going to do?**
