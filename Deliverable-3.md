@@ -46,6 +46,8 @@ The colors of the store is to try to view the page with freshness, quality of th
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/a52f1ea2-4b4c-4228-93bb-b75a8207230b)
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/73e99413-68de-48b5-8299-3bf74f553ea5)
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/f3fcc927-c5eb-4492-b5c4-75852f23d795)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/e78af852-1367-425f-a121-0bc71ae1748b)
+
 
 
 
