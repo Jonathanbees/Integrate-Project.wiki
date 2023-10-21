@@ -17,7 +17,12 @@
 
 ## 1.3.2 Data diccionary
 
-<img width="456" alt="image" src="https://github.com/Jonathanbees/Integrate-Project/assets/106133874/41c94dab-96c8-4019-aeab-859a2184c386">
+<img width="463" alt="image" src="https://github.com/Jonathanbees/Integrate-Project/assets/106133874/8351b94f-9c56-44b6-9e8e-ddcc0ded0488">
+<img width="472" alt="image" src="https://github.com/Jonathanbees/Integrate-Project/assets/106133874/98527a95-24f4-45b1-933c-ac5f357ad041">
+<img width="435" alt="image" src="https://github.com/Jonathanbees/Integrate-Project/assets/106133874/feb4319b-cbc0-462a-9a96-6be2f407b2ce">
+<img width="467" alt="image" src="https://github.com/Jonathanbees/Integrate-Project/assets/106133874/de6e54c4-8038-4b68-9607-02fbf3d2da85">
+<img width="470" alt="image" src="https://github.com/Jonathanbees/Integrate-Project/assets/106133874/f7c04ee8-295b-43fc-a01f-577b28183e7c">
+<img width="466" alt="image" src="https://github.com/Jonathanbees/Integrate-Project/assets/106133874/33dfcd4e-8276-4e16-95e3-2d79c7ae6d0d">
 
 
 # 2. Corporate Image
