@@ -33,6 +33,15 @@
 ### Palette
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/ed51ba3c-619f-49da-a38f-41c393d19468)
 
+### Main images
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/58eb82cf-b537-4aec-8a35-7b97a26754d7)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/cd37857d-adfb-49b5-a95e-345cb7da1e4b)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/a52f1ea2-4b4c-4228-93bb-b75a8207230b)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/73e99413-68de-48b5-8299-3bf74f553ea5)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/f3fcc927-c5eb-4492-b5c4-75852f23d795)
+
+
+
 
 # 3. Repository
 
