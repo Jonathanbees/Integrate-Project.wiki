@@ -27,6 +27,13 @@
 
 # 2. Corporate Image
 
+### Logo
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/52b66120-2db2-4252-a375-9ce9ef8bb223)
+
+### Palette
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/ed51ba3c-619f-49da-a38f-41c393d19468)
+
+
 # 3. Repository
 
 # 4. Video
