@@ -17,18 +17,18 @@
 
 ## 1.3.2 Data diccionary
 
-Product
-•	idproduct: Número de identificación único para el producto
-•	name: Nombre del producto
-•	description: Descripción del producto
-•	purchase_price: Precio al cual el dueño de la tienda compra el producto
-•	sale_price: Precio al cual el dueño de la tienda vende el producto
-•	available_quantity: Cantidad disponible para la venta en la tienda
-•	quantity_sold: Unidades vendidas en la tienda
-•	image: Imagen del producto
-•	tags: Etiquetas para facilitar la búsqueda del producto en la página web
-•	expiration_date: Fecha de vencimiento del producto
-•	category_idcategory: Número de identificación de la categoría a la que pertenece el producto
+# Product
+-idproduct: Número de identificación único para el producto
+-name: Nombre del producto
+-description: Descripción del producto
+-purchase_price: Precio al cual el dueño de la tienda compra el producto
+-sale_price: Precio al cual el dueño de la tienda vende el producto
+-available_quantity: Cantidad disponible para la venta en la tienda
+-quantity_sold: Unidades vendidas en la tienda
+-image: Imagen del producto
+-tags: Etiquetas para facilitar la búsqueda del producto en la página web
+-expiration_date: Fecha de vencimiento del producto
+-category_idcategory: Número de identificación de la categoría a la que pertenece el producto
 
 Category
 •	idcategory: Número de identificación único de la categoría
