@@ -56,8 +56,8 @@ https://github.com/users/Jonathanbees/projects/1
 
 # 4.2. Weekly Meetings
 
-https://github.com/Jonathanbees/Integrate-Project/wiki/Weeklys
+[Link to Weekly Meetings](https://github.com/Jonathanbees/Integrate-Project/wiki/Weeklys)
 
 # 4.3. Retrospective
 
-https://github.com/Jonathanbees/Integrate-Project/wiki/Sprint-Retrospectives
+[Link to retrospective](https://github.com/Jonathanbees/Integrate-Project/wiki/Sprint-Retrospectives)
