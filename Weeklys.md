@@ -63,16 +63,25 @@ I'm going to correct some interface errors, like the language of the footer
 There are no obstacles yet
 ## Week 10
 ### **What did I do?**
+I did some of the cart prototypes, for examples, ideas about it, or something like that
 ### **What am I going to do?**
+I am going to do the functions related to the cart that include the add to cart button and the display to see all of this.
 ### Are there any obstacles in the way?
+There are no obstacles
 ## Week 11
 ### **What did I do?**
+I did some of the functions related to the cart, like: display the products that are added to the cart, and the add to cart button
 ### **What am I going to do?**
+I am going to try to add the edit quantity into the cart display to adjust it according of the user selection
 ### Are there any obstacles in the way?
+The buttons and the function to display the cart with their functionalities had been very stressfull and hard to develop, but at least we did it
 ## Week 12
 ### **What did I do?**
+I did some of the other function support to my partners, like the add to wishlist button
 ### **What am I going to do?**
+I am going to see how can i implement some of graphics into the admin panel to develop it into the sprint 4
 ### Are there any obstacles in the way?
+Maybe the way to develop it will be a little stressfull
 # Juan Jose Restrep Hernandez:
 ## Week 2:
 ### **What I am going to do?**
