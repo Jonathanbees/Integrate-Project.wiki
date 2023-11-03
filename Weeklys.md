@@ -248,3 +248,10 @@ The cart section was not as easy as it seemed, at least technically, it was nece
 I'm going to polish up the views of the products that are about to expire, and I'm going to make those discounts reflect in the cart. I'm also going to try to make the functionality to edit quantities within the cart.
 ### Are there any obstacles in the way?
 It is difficult to make progress on all the proposed sections for deliverable 3, it requires time and awareness from all team members.
+## Week 13
+### **What did I do?**
+I helped my colleague in charge of the wish list, I was able to perform the functionality of editing the quantities of the products that are in the shopping cart, we performed the third sprint review of the project.
+### **What am I going to do?**
+We decided that the last 3 sections we will focus on for sprint 4 are: Purchase Completion, Product Analytics and sales on the admin side, and reviews by buyers on products purchased. I'm going to do the purchase completion function, which involves verifying that the quantities do not exceed the inventory; that when the purchase is made, the quantities are deducted from the inventory; and that the purchase information is stored for later viewing in a purchase history.
+### Are there any obstacles in the way?
+Not at the moment.
