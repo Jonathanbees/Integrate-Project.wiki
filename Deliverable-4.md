@@ -22,6 +22,7 @@
 
 
 # 4. Usability analysis
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/95257149/5b05fe34-f06f-4175-b7ba-36ea31147e2e)
 
 # 5. Repository
 https://github.com/Jonathanbees/Integrate-Project
