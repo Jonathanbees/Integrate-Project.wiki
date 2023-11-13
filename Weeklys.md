@@ -255,3 +255,24 @@ I helped my colleague in charge of the wish list, I was able to perform the func
 We decided that the last 3 sections we will focus on for sprint 4 are: Purchase Completion, Product Analytics and sales on the admin side, and reviews by buyers on products purchased. I'm going to do the purchase completion function, which involves verifying that the quantities do not exceed the inventory; that when the purchase is made, the quantities are deducted from the inventory; and that the purchase information is stored for later viewing in a purchase history.
 ### Are there any obstacles in the way?
 Not at the moment.
+## Week 14
+### **What did I do?**
+This week in class we did the fourth workshop about deployment using Google Cloud
+### **What am I going to do?**
+It would be great to deploy our application, but at the moment there are other more important things to do.
+### Are there any obstacles in the way?
+Not at the moment.
+## Week 15
+### **What did I do?**
+I have started to work in the order creation.
+### **What am I going to do?**
+To finish the order creation function, as well as the payment and cancellation of this one, also the purchase history.
+### Are there any obstacles in the way?
+Not at the moment.
+## Week 16
+### **What did I do?**
+I have alredy commited all the advances in which I worked: order creation, which involves to reserve the order products from the general inventory, this happens at least for 5 minutes, it could 30, 60... as an estimate of time in which the buyer can pay the order, the time counter is shown in live, otherwise the order will be automatically cancelled and the products of the order will be released. If the buyer pay, the order passes to be "confirmado", and now is posible that the buyer see the order in the orders section as confirmed
+### **What am I going to do?**
+I will try to fix some details, and try to deploy de application
+### Are there any obstacles in the way?
+Yeah, and one really bad, for me and for my coworker Jonathan, the interface was damaged after manipulate some files, we do not know the reason, it is really frustrating, even in the deployed version is visible the fail
