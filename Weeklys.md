@@ -164,11 +164,43 @@ Figuring out how to make those discounts appear was a bit challenging, but with 
 
 ## Week 12:
 ### **What did I do?**
-As a team, we had a mentoring session with Professor Paola, where we clarified aspects of Deliverable 3, such as project goals based on analytics. The cart section turned out to be technically challenging, and I assisted my partner, Jonathan, to improve its performance.
+As a team, we had a mentoring session with Professor Paola, where we clarified aspects of Deliverable 3, such as project goals based on analytics. The cart section turned out to be technically challenging, and I assisted my partner, Jonathan, in improving its performance.
 ### **What am I going to do?**
 I'm going to refine the views for products about to expire and make sure those discounts are displayed in the cart. Additionally, I'll attempt to implement the functionality for users to adjust quantities in the cart.
 ### Are there any obstacles in the way?
-Making progress on all the proposed sections for Deliverable 3 is demanding, requiring time and commitment from the entire team.
+Making progress on all the proposed sections for Deliverable 3 is demanding, requires time and commitment from the entire team.
+
+## Week 13
+### **What did I do?**
+I focused on enhancing the wish list feature and actively participated in the third sprint review.
+### **What am I going to do?**
+In the upcoming tasks for sprint 4, my main goal is to complete the product rating system using stars. We'll evaluate how it progresses.
+### **Any challenges?**
+No significant obstacles encountered so far.
+
+## Week 14
+### **What did I do?**
+This week's class featured a workshop on deploying applications using Google Cloud.
+### **What am I going to do?**
+While deploying our application is a pending task, our immediate priorities are directed elsewhere.
+### **Any challenges?**
+No current obstacles in the way.
+
+## Week 15
+### **What did I do?**
+I initiated work on the review system and provided assistance to my teammates with their sprints.
+### **What am I going to do?**
+This week's focus will be on completing the order creation process, finalizing payment and cancellation functionalities, and implementing a purchase history section.
+### **Any challenges?**
+No notable challenges encountered so far.
+
+## Week 16
+### **What did I do?**
+I attempted to finalize the review system, but unfortunately, success eluded us. Despite this, we successfully committed changes related to order creation and product purchases. Additionally, my colleague achieved success in creating data analysis graphs for the store, which will be viewed by the administrator.
+### **What am I going to do?**
+I'll concentrate on resolving any remaining details and make an attempt to deploy the application.
+### **Any challenges?**
+Yes, a significant challenge emerged. The project's interface was compromised after manipulating some files, leading to frustration. This issue persists even in the deployed version.
 
 # Santiago Gomez Alzate
 ## Week 2:
