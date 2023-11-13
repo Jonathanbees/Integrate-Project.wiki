@@ -6,6 +6,7 @@
 # 3.System design
 
 ## 3.1 Data Model
+![modelo_relacional_imagen](https://github.com/Jonathanbees/Integrate-Project/assets/95257149/28c087a6-478d-48f0-abfd-7a5024bfc5ef)
 
 ## 3.2 Implementation View
 
