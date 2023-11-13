@@ -1,7 +1,7 @@
 
 # 1. Project requirements
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/95257149/5a2d56a6-c16a-4f6b-9591-53bf8a1ac7e6)
-
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/95257149/859007e9-704b-4e9b-a6fe-cfbfad131379)
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/95257149/90b12a35-299d-487d-9de1-1f7b5ffb9fc0)
 
 # 2. Poster
