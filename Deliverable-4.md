@@ -14,6 +14,8 @@
 ![modelo_relacional_imagen](https://github.com/Jonathanbees/Integrate-Project/assets/95257149/28c087a6-478d-48f0-abfd-7a5024bfc5ef)
 
 ## 3.2 Implementation View
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/3dbd3f47-1cd9-4b54-8a77-5564a8f407b2)
+
 
 ## 3.3 Deployment View
 ![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/48d7749f-6868-42f3-8094-1c8c00824cc3)
