@@ -27,6 +27,8 @@
 # 5. Repository
 https://github.com/Jonathanbees/Integrate-Project#readme
 
+# 6. video
 
+https://youtu.be/KyG1fH8Hp5w?si=jphXGWkiWR3yULhR
 
 
