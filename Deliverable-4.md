@@ -6,7 +6,7 @@
 
 # 2. Poster
 
-![](C:\Users\Jonathan\Desktop\EAFIT\Semestre 5\Proyecto integrador"C:\Users\Jonathan\Desktop\EAFIT\Semestre 5\Proyecto integrador\Yellow Informational Data Insurance Infographic.png")
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/242deb9c-b211-438f-bc0b-c13ff3bbccc8)
 
 # 3.System design
 
