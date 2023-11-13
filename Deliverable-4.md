@@ -3,6 +3,8 @@
 
 # 2. Poster
 
+![](C:\Users\Jonathan\Desktop\EAFIT\Semestre 5\Proyecto integrador"C:\Users\Jonathan\Desktop\EAFIT\Semestre 5\Proyecto integrador\Yellow Informational Data Insurance Infographic.png")
+
 # 3.System design
 
 ## 3.1 Data Model
