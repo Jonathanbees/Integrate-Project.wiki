@@ -18,7 +18,7 @@
 
 
 ## 3.3 Deployment View
-![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/48d7749f-6868-42f3-8094-1c8c00824cc3)
+![image](https://github.com/Jonathanbees/Integrate-Project/assets/78938901/e1eab321-7220-42e7-8098-0e63fa957715)
 
 
 # 4. Usability analysis
