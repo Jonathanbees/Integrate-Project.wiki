@@ -82,7 +82,34 @@ I did some of the other function support to my partners, like the add to wishlis
 I am going to see how can i implement some of graphics into the admin panel to develop it into the sprint 4
 ### Are there any obstacles in the way?
 Maybe the way to develop it will be a little stressfull
-
+## Week 13
+### **What did I do?**
+I started to see some about the graphics to analize some of the functions of the page
+### **What am I going to do?**
+I am going to try to start the implementation of at least one of the graphics
+### Are there any obstacles in the way?
+Implement this function sometimes is very difficult, so, i don´t know if it´s gonna be hard
+## Week 14
+### **What did I do?**
+I started to implement some of the functions about the graphics
+### **What am I going to do?**
+I am going to continue in the develop of that function with other graphics
+### Are there any obstacles in the way?
+It´s a little difficult to look up after the functions of the views.py which i must improve to see other graphics
+## Week 15
+### **What did I do?**
+I almost finished the graphics implementation
+### **What am I going to do?**
+I´m gonna finish the functions about the graphics
+### Are there any obstacles in the way?
+There was some problems about the develop in cloud, but at least everything can be alright
+## Week 16
+### **What did I do?**
+I polished the css styles in the graphics view
+### **What am I going to do?**
+There is nothing that i will do because the project is already finished, except if i want to look for other functions by myself
+### Are there any obstacles in the way?
+There are no obstacles
 # Juan Jose Restrep Hernandez:
 ## Week 2:
 ### **What I am going to do?**
